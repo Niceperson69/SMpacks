@@ -18,8 +18,8 @@ const translations = {
         ofText: "of",
         shadersText: "shaders",
         noResultText: "No matching shaders",
-        comingSoonTitle: "Modpacks Are Ready",
-        comingSoonDesc: "Modpacks will be shared when we reach 2,000 followers.",
+        comingSoonTitle: "Discontinued",
+        comingSoonDesc: "Modpacks are discontinued for now.",
         releaseKicker: "Upcoming Release",
         releaseDescription: "These shaders will be released when the account reaches 4,000 followers.",
         releaseFollowersText: "Release at 4,000 followers",
@@ -73,8 +73,8 @@ const translations = {
         ofText: "dari",
         shadersText: "shader",
         noResultText: "Tidak ada shader yang cocok",
-        comingSoonTitle: "Modpack Sudah Siap",
-        comingSoonDesc: "Modpack akan dibagikan saat akun mencapai 2.000 followers.",
+        comingSoonTitle: "Discontinued",
+        comingSoonDesc: "Modpack dihentikan untuk sementara waktu.",
         releaseKicker: "Segera Hadir",
         releaseDescription: "Shader ini akan dirilis saat akun mencapai 4.000 followers.",
         releaseFollowersText: "Rilis saat mencapai 4.000 followers",
@@ -128,8 +128,8 @@ const translations = {
         ofText: "ng",
         shadersText: "shader",
         noResultText: "Walang shader na tugma",
-        comingSoonTitle: "Hand na ang mga Modpack",
-        comingSoonDesc: "Ibabahagi ang mga modpack kapag umabot na sa 2,000 followers.",
+        comingSoonTitle: "Discontinued",
+        comingSoonDesc: "Ang mga modpack ay itinigil pansamantala.",
         releaseKicker: "Malapit nang I-release",
         releaseDescription: "Ire-release ang mga shader na ito kapag umabot ang account sa 4,000 followers.",
         releaseFollowersText: "I-release sa 4,000 followers",
@@ -161,7 +161,7 @@ const translations = {
         modpack1Title: "Pangunahing Modpack",
         modpack1Subtitle: "Ito ang modpack na ginagamit ko para gumawa ng Minecraft content.",
         modpack2Title: "Pangunahing Modpack (Frog Mod)",
-        modpack2Subtitle: "Ang pangunahing modpack ngunit may Frog Mod na idinagdag.",
+        modpack2Subtitle: "Ang pangunahing modpack ngunit may Frog Mod (Ribbits) na idinagdag.",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Platform : Fabric Loader 0.19.2",
         badgeBy: "ni Seiyant"
@@ -171,7 +171,7 @@ const translations = {
         modpackHeroSubhead: "Modpack được Seiyant sử dụng",
         followLabel: "Theo dõi TikTok →",
         donateTitle: "Ủng hộ Seiyant",
-        donateSub: "Donate qua Sociabuzz →",
+        donateSub: "Quyên góp qua Sociabuzz →",
         disclaimerText: "<p>Tất cả các file shader ở đây chỉ là bản chỉnh sửa của tôi, Seiyant. Tôi không phải là người tạo ra các shader này, và tôi không bao giờ tuyên bố như vậy. Tôi chỉ điều chỉnh cài đặt để chúng trông đẹp hơn và chạy mượt mà hơn. Mọi bản quyền thuộc về nhà phát triển shader gốc.</p><p>Tất cả cài đặt shader đều miễn phí. Vì vậy, đừng lãng phí tiền mua config shader, hãy tôn trọng và ủng hộ các nhà phát triển gốc.</p>",
         modpackDisclaimerText: "Nếu có bất kỳ lỗi hoặc vấn đề gì, hãy nhắn tin cho tài khoản của tôi và đảm bảo bạn đã theo dõi.",
         modpackDisclaimerTitle: "Tuyên bố miễn trừ",
@@ -183,8 +183,8 @@ const translations = {
         ofText: "của",
         shadersText: "shader",
         noResultText: "Không có shader phù hợp",
-        comingSoonTitle: "Modpacks Đã Sẵn Sàng",
-        comingSoonDesc: "Modpacks sẽ được chia sẻ khi đạt 2.000 người theo dõi.",
+        comingSoonTitle: "Discontinued",
+        comingSoonDesc: "Các modpack tạm thời ngừng phát hành.",
         releaseKicker: "Sắp Ra Mắt",
         releaseDescription: "Các shader này sẽ được phát hành khi tài khoản đạt 4.000 người theo dõi.",
         releaseFollowersText: "Phát hành ở 4.000 người theo dõi",
@@ -216,7 +216,7 @@ const translations = {
         modpack1Title: "Modpack Chính",
         modpack1Subtitle: "Đây là modpack tôi dùng để tạo nội dung Minecraft.",
         modpack2Title: "Modpack Chính (Frog Mod)",
-        modpack2Subtitle: "Modpack chính nhưng có thêm Frog Mod.",
+        modpack2Subtitle: "Modpack chính nhưng có thêm Frog Mod (Ribbits).",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Nền tảng : Fabric Loader 0.19.2",
         badgeBy: "bởi Seiyant"
@@ -238,8 +238,8 @@ const translations = {
         ofText: "из",
         shadersText: "шейдеров",
         noResultText: "Шейдеры не найдены",
-        comingSoonTitle: "Модпаки Готовы",
-        comingSoonDesc: "Модпаки будут доступны, когда наберём 2 000 подписчиков.",
+        comingSoonTitle: "Discontinued",
+        comingSoonDesc: "Модпаки временно прекращены.",
         releaseKicker: "Скорый Релиз",
         releaseDescription: "Эти шейдеры будут выпущены, когда аккаунт достигнет 4 000 подписчиков.",
         releaseFollowersText: "Релиз при 4 000 подписчиках",
@@ -271,7 +271,7 @@ const translations = {
         modpack1Title: "Основной Модпак",
         modpack1Subtitle: "Это модпак, который я использую для создания контента Minecraft.",
         modpack2Title: "Основной Модпак (Frog Mod)",
-        modpack2Subtitle: "Основной модпак, но с добавлением Frog Mod.",
+        modpack2Subtitle: "Основной модпак, но с добавлением Frog Mod (Ribbits).",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Платформа : Fabric Loader 0.19.2",
         badgeBy: "от Seiyant"
@@ -293,8 +293,8 @@ const translations = {
         ofText: "de",
         shadersText: "shaders",
         noResultText: "No hay shaders que coincidan",
-        comingSoonTitle: "Modpacks Listos",
-        comingSoonDesc: "Los modpacks se compartirán cuando lleguemos a 2,000 seguidores.",
+        comingSoonTitle: "Discontinued",
+        comingSoonDesc: "Los modpacks están descontinuados por ahora.",
         releaseKicker: "Próximamente",
         releaseDescription: "Estos shaders se lanzarán cuando la cuenta alcance los 4.000 seguidores.",
         releaseFollowersText: "Lanzamiento a los 4.000 seguidores",
@@ -326,7 +326,7 @@ const translations = {
         modpack1Title: "Modpack Principal",
         modpack1Subtitle: "Este es el modpack que uso para crear contenido de Minecraft.",
         modpack2Title: "Modpack Principal (Frog Mod)",
-        modpack2Subtitle: "El modpack principal pero con Frog Mod añadido.",
+        modpack2Subtitle: "El modpack principal pero con Frog Mod (Ribbits) añadido.",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Plataforma : Fabric Loader 0.19.2",
         badgeBy: "por Seiyant"
@@ -348,8 +348,8 @@ const translations = {
         ofText: "de",
         shadersText: "shaders",
         noResultText: "Nenhum shader correspondente",
-        comingSoonTitle: "Modpacks Prontos",
-        comingSoonDesc: "Os modpacks serão compartilhados quando alcançarmos 2.000 seguidores.",
+        comingSoonTitle: "Discontinued",
+        comingSoonDesc: "Os modpacks estão descontinuados por enquanto.",
         releaseKicker: "Em Breve",
         releaseDescription: "Esses shaders serão lançados quando a conta atingir 4.000 seguidores.",
         releaseFollowersText: "Lançamento aos 4.000 seguidores",
@@ -381,7 +381,7 @@ const translations = {
         modpack1Title: "Modpack Principal",
         modpack1Subtitle: "Este é o modpack que uso para criar conteúdo de Minecraft.",
         modpack2Title: "Modpack Principal (Frog Mod)",
-        modpack2Subtitle: "O modpack principal, mas com Frog Mod adicionado.",
+        modpack2Subtitle: "O modpack principal, mas com Frog Mod (Ribbits) adicionado.",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Plataforma : Fabric Loader 0.19.2",
         badgeBy: "por Seiyant"
@@ -1066,15 +1066,6 @@ function openItemPage(type, item, updateHash = true) {
 
     document.getElementById('detailBackText').innerText = t.detailBackText || 'Back';
 
-    const iconBtn = document.getElementById('detailIconBtn');
-    const iconText = document.getElementById('detailIconText');
-    if (iconBtn) {
-        iconBtn.href = isShader ? item.icon : 'imgs/fabric.png';
-        iconBtn.download = (title || 'icon').replace(/[^a-z0-9]+/gi, '_').replace(/^_+|_+$/g, '') + '.png';
-        iconBtn.style.display = 'inline-flex';
-    }
-    if (iconText) iconText.innerText = t.downloadIconText || 'Download Icon';
-
     const sourceBtn = document.getElementById('detailSourceBtn');
     const sourceText = document.getElementById('detailSourceText');
     if (isShader && item.sourceUrl) {
@@ -1330,9 +1321,9 @@ function switchTab(tab) {
         modpacksTab.classList.add('active');
         shadersTab.classList.remove('active');
         downloadList.style.display = 'none';
-        modpackList.style.display = 'flex';
+        modpackList.style.display = 'none';
         modpackDisclaimer.style.display = 'block';
-        comingSoon.style.display = 'none';
+        comingSoon.style.display = 'block';
         disclaimerCard.style.display = 'none';
         searchBox.style.display = 'none';
         paginationTop.style.display = 'none';

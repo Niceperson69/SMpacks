@@ -113,6 +113,7 @@
             </div>
 
             
+            <div class="toolbar-row">
             <div class="search-box">
                 <span class="material-symbols-outlined">search</span>
                 <input type="text" id="searchInput" placeholder="Search files...">
@@ -151,8 +152,8 @@
                     </div>
                 </div>
             </div>
+            </div>
 
-            
             <div class="pagination-control" id="paginationTop">
                 <button class="page-btn" id="prevBtnTop"><span class="material-symbols-outlined">chevron_left</span> <span id="prevText">Prev</span></button>
                 <span class="page-number" id="pageIndicatorTop">Page 1</span>
@@ -179,7 +180,7 @@
             
             <div class="coming-soon-area" id="comingSoonArea" style="display: none;">
                 <div class="coming-soon-glass">
-                    <span class="material-symbols-outlined">construction</span>
+                    <div class="m3-loading" role="progressbar" aria-label="Loading"></div>
                     <h3 id="comingSoonTitle">Modpacks Are Ready</h3>
                     <p id="comingSoonDesc">Modpacks will be shared when we reach 2,000 followers.</p>
                 </div>
@@ -219,10 +220,6 @@
                     </a>
                     <p class="detail-description" id="detailDescription" style="display: none;"></p>
                     <div class="detail-actions" id="detailActions" style="display: none;">
-                        <a class="detail-download-btn detail-icon-btn" id="detailIconBtn" href="#" download>
-                            <span class="material-symbols-outlined">image</span>
-                            <span id="detailIconText">Download Icon</span>
-                        </a>
                         <a class="detail-download-btn detail-source-btn" id="detailSourceBtn" href="#" target="_blank" rel="noopener" style="display: none;">
                             <span class="material-symbols-outlined">open_in_new</span>
                             <span id="detailSourceText">Original Source</span>
