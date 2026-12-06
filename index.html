@@ -85,6 +85,16 @@
                     </div>
                     <div class="combined-icon"><span class="material-symbols-outlined">chevron_right</span></div>
                 </a>
+                <div class="combined-divider"></div>
+                <button class="combined-item tutorial-part" id="tutorialCardBtn" type="button">
+                    <div class="combined-left">
+                        <div class="support-icon"><span class="material-symbols-outlined">play_circle</span></div>
+                        <div class="combined-text">
+                            <div class="combined-username" id="tutorialBtnText">How to install</div>
+                        </div>
+                    </div>
+                    <div class="combined-icon"><span class="material-symbols-outlined">chevron_right</span></div>
+                </button>
             </div>
 
             
@@ -203,18 +213,12 @@
                 <div class="item-detail-card">
                     <img src="" alt="" class="detail-icon" id="detailIcon">
                     <h2 class="detail-title" id="detailTitle"></h2>
-                    <div class="detail-meta" id="detailMeta" style="display: none;">
-                        <span id="detailDeveloper"></span>
-                        <span class="detail-meta-dot">•</span>
-                        <span id="detailEditor"></span>
-                    </div>
-                    <p class="detail-install-instructions" id="detailInstructions" style="display: none;"></p>
+                    <a class="detail-download-btn detail-primary-btn" id="detailDownloadBtn" href="#" target="_blank" rel="noopener">
+                        <span class="material-symbols-outlined">download</span>
+                        <span id="detailDownloadText">Download</span>
+                    </a>
                     <p class="detail-description" id="detailDescription" style="display: none;"></p>
                     <div class="detail-actions" id="detailActions" style="display: none;">
-                        <a class="detail-download-btn" id="detailDownloadBtn" href="#" target="_blank" rel="noopener">
-                            <span class="material-symbols-outlined">download</span>
-                            <span id="detailDownloadText">Download</span>
-                        </a>
                         <a class="detail-download-btn detail-icon-btn" id="detailIconBtn" href="#" download>
                             <span class="material-symbols-outlined">image</span>
                             <span id="detailIconText">Download Icon</span>
@@ -223,9 +227,49 @@
                             <span class="material-symbols-outlined">open_in_new</span>
                             <span id="detailSourceText">Original Source</span>
                         </a>
+                        <button class="detail-download-btn detail-mg-btn" id="detailMobileGluesBtn" type="button" style="display: none;">
+                            <span class="material-symbols-outlined">settings</span>
+                            <span id="detailMobileGluesText">Mobile Glues Settings</span>
+                        </button>
                     </div>
-                    <div class="detail-downloads" id="detailDownloads" style="display: none;">
-                        <div class="detail-download-list" id="detailDownloadList"></div>
+                </div>
+            </div>
+
+            <div class="tutorial-page" id="tutorialPage" style="display: none;">
+                <button class="detail-back-btn" id="tutorialBackBtn" type="button">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                    <span id="tutorialBackText">Back</span>
+                </button>
+                <div class="tutorial-card">
+                    <h2 class="tutorial-title" id="tutorialTitle">How to install</h2>
+                    <p class="tutorial-desc" id="tutorialDesc"></p>
+                    <div class="tutorial-videos">
+                        <div class="tutorial-video-card">
+                            <div class="tutorial-video-title" id="tutorialVideo1Title"></div>
+                            <div class="tutorial-video-wrap" id="tutorialVideoWrap1">
+                                <video id="tutorialVideo1" src="imgs/tut1.mp4" poster="imgs/thu1.jpg" data-res="720p" controls preload="metadata" playsinline></video>
+                            </div>
+                            <div class="tutorial-res-row">
+                                <div class="tutorial-res-group" role="group" aria-label="Resolution">
+                                    <button class="tutorial-res-btn active" type="button" data-video="tutorialVideo1" data-res="720p">720p</button>
+                                    <button class="tutorial-res-btn" type="button" data-video="tutorialVideo1" data-res="480p">480p</button>
+                                    <button class="tutorial-res-btn" type="button" data-video="tutorialVideo1" data-res="360p">360p</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tutorial-video-card">
+                            <div class="tutorial-video-title" id="tutorialVideo2Title"></div>
+                            <div class="tutorial-video-wrap" id="tutorialVideoWrap2">
+                                <video id="tutorialVideo2" src="imgs/tut2.mp4" poster="imgs/thu2.jpg" data-res="720p" controls preload="metadata" playsinline></video>
+                            </div>
+                            <div class="tutorial-res-row">
+                                <div class="tutorial-res-group" role="group" aria-label="Resolution">
+                                    <button class="tutorial-res-btn active" type="button" data-video="tutorialVideo2" data-res="720p">720p</button>
+                                    <button class="tutorial-res-btn" type="button" data-video="tutorialVideo2" data-res="480p">480p</button>
+                                    <button class="tutorial-res-btn" type="button" data-video="tutorialVideo2" data-res="360p">360p</button>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -255,6 +299,21 @@
         <div class="footer">
             <span class="material-symbols-outlined">check_circle</span> 
             2026 - SeiyantTheCreator
+        </div>
+    </div>
+
+
+    <div class="mg-modal" id="mobileGluesModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="mobileGluesTitle">
+        <div class="mg-modal-backdrop" id="mobileGluesBackdrop"></div>
+        <div class="mg-modal-card" role="document">
+            <div class="mg-modal-header">
+                <h3 class="mg-modal-title" id="mobileGluesTitle">Mobile Glues Settings</h3>
+                <button class="mg-modal-close" id="mobileGluesCloseBtn" type="button" aria-label="Close">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <p class="mg-modal-notice" id="mobileGluesNotice"></p>
+            <img src="imgs/MG.jpg" alt="Mobile Glues Settings" class="mg-modal-img">
         </div>
     </div>
 

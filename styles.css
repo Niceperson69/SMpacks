@@ -443,6 +443,7 @@ body.light-mode .support-icon .material-symbols-outlined {
 .combined-item:active {
     transform: scale(0.98);
 }
+button.combined-item { width: 100%; background: transparent; border: none; font: inherit; color: inherit; cursor: pointer; text-align: left; }
 
 .combined-left {
     display: flex;
@@ -1313,6 +1314,55 @@ body.light-mode .detail-description { color: rgba(58,42,36,0.60); }
 body.light-mode .detail-install-instructions { color: rgba(58,42,36,0.56); }
 body.light-mode .detail-download-btn { background: rgba(58,42,36,0.04); border-color: rgba(58,42,36,0.07); color: #3a2a24; }
 body.light-mode .detail-download-btn:hover { background: rgba(197,181,170,0.15); border-color: #c5b5aa; }
+
+.mg-modal { position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center; padding: 16px; }
+.mg-modal.open { display: flex; }
+.mg-modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,0.65); }
+.mg-modal-card { position: relative; width: 100%; max-width: 520px; max-height: 88vh; overflow-y: auto; background: #2a1f1a; border: 1px solid rgba(212,197,184,0.08); border-radius: 20px; padding: 20px; box-shadow: 0 12px 40px rgba(0,0,0,0.45); animation: fadeUp 0.25s ease-out; }
+.mg-modal-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.mg-modal-title { margin: 0; font-size: 17px; line-height: 1.3; color: #d4c5b8; }
+.mg-modal-close { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; padding: 0; background: transparent; border: 1px solid rgba(212,197,184,0.10); border-radius: 10px; color: #d4c5b8; font: inherit; cursor: pointer; transition: all 0.15s ease; }
+.mg-modal-close:hover { background: rgba(212,197,184,0.08); }
+.mg-modal-close .material-symbols-outlined { font-size: 20px; }
+.mg-modal-notice { margin: 0 0 14px; font-size: 13px; line-height: 1.6; color: rgba(212,197,184,0.75); }
+.mg-modal-img { display: block; width: auto; max-width: 100%; height: auto; max-height: 62vh; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 12px; border: 1px solid rgba(212,197,184,0.08); background: #000; margin: 0 auto; }
+body.light-mode .mg-modal-card { background: #ede7e3; border-color: rgba(58,42,36,0.08); box-shadow: 0 12px 40px rgba(58,42,36,0.20); }
+body.light-mode .mg-modal-title { color: #3a2a24; }
+body.light-mode .mg-modal-close { color: #3a2a24; border-color: rgba(58,42,36,0.10); }
+body.light-mode .mg-modal-close:hover { background: rgba(58,42,36,0.06); }
+body.light-mode .mg-modal-notice { color: rgba(58,42,36,0.72); }
+body.light-mode .mg-modal-img { border-color: rgba(58,42,36,0.08); }
+
+.detail-primary-btn { margin: 6px auto 20px; min-height: 46px; padding: 12px 28px; border-radius: 999px; font-size: 14px; font-weight: 600; background: #d4c5b8; border-color: #d4c5b8; color: #2a1f1a; }
+.detail-primary-btn:hover { background: #e2d6cb; border-color: #e2d6cb; }
+body.light-mode .detail-primary-btn { background: #3a2a24; border-color: #3a2a24; color: #ede7e3; }
+body.light-mode .detail-primary-btn:hover { background: #54423a; border-color: #54423a; }
+
+.tutorial-page { animation: fadeUp 0.4s ease-out; padding: 4px 0 24px; }
+.tutorial-card { background: #2a1f1a; border: 1px solid rgba(212,197,184,0.06); border-radius: 28px; padding: 28px 20px; box-shadow: 0 4px 24px rgba(0,0,0,0.22); }
+.tutorial-title { margin: 0 0 8px; font-size: 23px; line-height: 1.25; color: #d4c5b8; text-align: center; }
+.tutorial-desc { max-width: 540px; margin: 0 auto 22px; font-size: 13px; line-height: 1.6; color: rgba(212,197,184,0.65); text-align: center; }
+.tutorial-videos { display: flex; flex-direction: column; gap: 20px; max-width: 640px; margin: 0 auto; }
+.tutorial-video-card { background: rgba(212,197,184,0.04); border: 1px solid rgba(212,197,184,0.06); border-radius: 28px; padding: 14px; }
+.tutorial-video-wrap { aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; background: #000; }
+.tutorial-video-wrap video { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; }
+.tutorial-video-wrap:fullscreen { border-radius: 0; }
+.tutorial-video-title { margin: 0 0 12px; font-size: 14px; font-weight: 600; line-height: 1.5; color: #d4c5b8; text-align: center; text-transform: uppercase; letter-spacing: 0.3px; }
+.tutorial-res-row { display: flex; justify-content: center; margin-top: 14px; }
+.tutorial-res-group { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; border: 1px solid rgba(212,197,184,0.10); background: rgba(212,197,184,0.05); }
+.tutorial-res-btn { border: none; background: transparent; color: rgba(212,197,184,0.75); font: inherit; font-size: 12px; font-weight: 600; padding: 8px 16px; border-radius: 999px; cursor: pointer; transition: all 0.15s ease; }
+.tutorial-res-btn:hover { color: #d4c5b8; }
+.tutorial-res-btn.active { background: #d4c5b8; color: #2a1f1a; }
+.tutorial-res-btn:disabled { opacity: 0.35; cursor: default; text-decoration: line-through; }
+body.light-mode .tutorial-card { background: #ede7e3; border-color: rgba(58,42,36,0.06); box-shadow: 0 4px 24px rgba(58,42,36,0.08); }
+body.light-mode .tutorial-title { color: #3a2a24; }
+body.light-mode .tutorial-desc { color: rgba(58,42,36,0.60); }
+body.light-mode .tutorial-video-card { background: rgba(58,42,36,0.03); border-color: rgba(58,42,36,0.06); }
+body.light-mode .tutorial-video-title { color: #3a2a24; }
+body.light-mode .tutorial-res-group { border-color: rgba(58,42,36,0.08); background: rgba(58,42,36,0.04); }
+body.light-mode .tutorial-res-btn { color: rgba(58,42,36,0.70); }
+body.light-mode .tutorial-res-btn:hover { color: #3a2a24; }
+body.light-mode .tutorial-res-btn.active { background: #3a2a24; color: #ede7e3; }
 
 .detail-downloads {
     width: 100%;

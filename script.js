@@ -30,6 +30,13 @@ const translations = {
         detailBackText: "Back",
         detailDownloadText: "Download",
         detailSourceText: "Original Source",
+        mobileGluesBtnText: "Mobile Glues Settings",
+        mobileGluesNotice: "These settings are made specifically for Derivative shaders. They are less recommended for other shaders.",
+        tutorialBtnText: "How to install",
+        tutorialTitle: "How to install",
+        tutorialDesc: "Choose a tutorial video below.",
+        tutorialVideo1Title: "HOW TO INSTALL/IMPORT SHADER 7z WITH ITS CONFIGURATION FILE (.txt)",
+        tutorialVideo2Title: "HOW TO INSTALL/IMPORT SHADER 7z WITHOUT ITS CONFIGURATION FILE",
         downloadsTitle: "Downloads",
         detailInstallText: "The shader file is an edited .7z archive, so extract it first, then move the shader file into the shaderpacks folder in your Minecraft folder. If the shader has a configuration (.txt), move it together with the shader .zip file. For example, \"Skylumine Shaders.zip\" and \"Skylumine Shaders.zip.txt\". If the .txt file does not have the same name as the shader file, do not move it into the shaderpacks folder.",
         sortTitle: "Sort",
@@ -57,7 +64,7 @@ const translations = {
         donateSub: "Donasi melalui Sociabuzz →",
         disclaimerText: "<p>Semua file shader di sini merupakan hasil edit yang dibuat oleh saya, Seiyant. Saya bukan pembuat asli shader tersebut dan tidak pernah mengklaim sebagai pembuatnya. Saya hanya menyesuaikan pengaturannya agar tampilannya lebih baik dan berjalan lebih ringan. Semua hak cipta tetap menjadi milik developer asli shader tersebut.</p><p>Semua pengaturan shader tersedia secara gratis. Oleh karena itu, tidak perlu mengeluarkan uang untuk membeli konfigurasi shader. Harap menghargai dan mendukung developer aslinya.</p>",
         modpackDisclaimerText: "Jika terdapat error atau masalah, silakan kirim DM ke akun saya dan pastikan Anda sudah mengikuti akun tersebut.",
-        modpackDisclaimerTitle: "Disclaimer",
+        modpackDisclaimerTitle: "Penafian",
         searchPlaceholder: "Cari file...",
         prevText: "Sebelumnya",
         nextText: "Selanjutnya",
@@ -78,6 +85,13 @@ const translations = {
         detailBackText: "Kembali",
         detailDownloadText: "Unduh",
         detailSourceText: "Sumber Asli",
+        mobileGluesBtnText: "Mobile Glues Settings",
+        mobileGluesNotice: "Pengaturan ini khusus dibuat untuk shader Derivative. Kurang direkomendasikan untuk shader lainnya.",
+        tutorialBtnText: "How to install",
+        tutorialTitle: "How to install",
+        tutorialDesc: "Pilih video tutorial di bawah ini.",
+        tutorialVideo1Title: "CARA INSTALL/IMPOR SHADER 7z BESERTA FILE KONFIGURASINYA (.txt)",
+        tutorialVideo2Title: "CARA INSTALL/IMPOR SHADER 7z TANPA FILE KONFIGURASINYA",
         downloadsTitle: "Download",
         detailInstallText: "File shader ini adalah hasil edit dalam format .7z, jadi ekstrak terlebih dahulu lalu pindahkan file shader ke folder shaderpacks di folder Minecraft kalian. Jika shader memiliki konfigurasi (.txt), pindahkan juga bersamaan dengan file shader .zip. Contohnya \"Skylumine Shaders.zip\" dan \"Skylumine Shaders.zip.txt\". Jika nama file (.txt) tidak sama dengan nama file shader, jangan pindahkan file tersebut ke folder shaderpacks.",
         sortTitle: "Urutkan",
@@ -125,7 +139,14 @@ const translations = {
         closeBtn: "Isara",
         detailBackText: "Bumalik",
         detailDownloadText: "I-download",
-        detailSourceText: "Mga Download",
+        detailSourceText: "Orihinal na Pinagmulan",
+        mobileGluesBtnText: "Mobile Glues Settings",
+        mobileGluesNotice: "Ang mga setting na ito ay partikular na ginawa para sa mga Derivative shader. Hindi ito gaanong inirerekomenda para sa ibang shader.",
+        tutorialBtnText: "How to install",
+        tutorialTitle: "How to install",
+        tutorialDesc: "Pumili ng tutorial video sa ibaba.",
+        tutorialVideo1Title: "PAANO MAG-INSTALL/MAG-IMPORT NG SHADER 7z KASAMA ANG CONFIGURATION FILE NITO (.txt)",
+        tutorialVideo2Title: "PAANO MAG-INSTALL/MAG-IMPORT NG SHADER 7z NANG WALANG CONFIGURATION FILE",
         downloadsTitle: "Mga Download",
         detailInstallText: "Ang shader file ay isang edited .7z archive, kaya i-extract muna ito at ilipat ang shader file sa shaderpacks folder sa Minecraft folder ninyo. Kung may configuration (.txt) ang shader, ilipat din ito kasama ng shader .zip file. Halimbawa, \"Skylumine Shaders.zip\" at \"Skylumine Shaders.zip.txt\". Kung hindi pareho ang pangalan ng .txt file at shader file, huwag itong ilipat sa shaderpacks folder.",
         sortTitle: "Ayusin",
@@ -143,7 +164,7 @@ const translations = {
         modpack2Subtitle: "Ang pangunahing modpack ngunit may Frog Mod na idinagdag.",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Platform : Fabric Loader 0.19.2",
-        badgeBy: "by Seiyant"
+        badgeBy: "ni Seiyant"
     },
     vn: {
         heroSubhead: "Tất cả shader được chỉnh sửa bởi Seiyant",
@@ -174,6 +195,13 @@ const translations = {
         detailBackText: "Quay lại",
         detailDownloadText: "Tải xuống",
         detailSourceText: "Nguồn Gốc",
+        mobileGluesBtnText: "Mobile Glues Settings",
+        mobileGluesNotice: "Các cài đặt này được tạo riêng cho shader Derivative. Ít được khuyến nghị cho các shader khác.",
+        tutorialBtnText: "How to install",
+        tutorialTitle: "How to install",
+        tutorialDesc: "Chọn video hướng dẫn bên dưới.",
+        tutorialVideo1Title: "CÁCH CÀI ĐẶT HOẶC NHẬP SHADER 7z KÈM TỆP CẤU HÌNH CỦA NÓ (.txt)",
+        tutorialVideo2Title: "CÁCH CÀI ĐẶT HOẶC NHẬP SHADER 7z KHÔNG CÓ TỆP CẤU HÌNH",
         downloadsTitle: "Tải xuống",
         detailInstallText: "File shader là bản chỉnh sửa ở định dạng .7z, vì vậy hãy giải nén trước rồi chuyển file shader vào thư mục shaderpacks trong thư mục Minecraft của bạn. Nếu shader có file cấu hình (.txt), hãy chuyển file đó cùng với shader .zip. Ví dụ: \"Skylumine Shaders.zip\" và \"Skylumine Shaders.zip.txt\". Nếu tên file (.txt) không giống tên file shader, không chuyển nó vào thư mục shaderpacks.",
         sortTitle: "Sắp xếp",
@@ -191,7 +219,7 @@ const translations = {
         modpack2Subtitle: "Modpack chính nhưng có thêm Frog Mod.",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Nền tảng : Fabric Loader 0.19.2",
-        badgeBy: "by Seiyant"
+        badgeBy: "bởi Seiyant"
     },
     ru: {
         heroSubhead: "Все шейдеры отредактированы Seiyant",
@@ -222,6 +250,13 @@ const translations = {
         detailBackText: "Назад",
         detailDownloadText: "Скачать",
         detailSourceText: "Оригинальный источник",
+        mobileGluesBtnText: "Mobile Glues Settings",
+        mobileGluesNotice: "Эти настройки созданы специально для шейдеров Derivative. Для других шейдеров они рекомендуются в меньшей степени.",
+        tutorialBtnText: "How to install",
+        tutorialTitle: "How to install",
+        tutorialDesc: "Выберите обучающее видео ниже.",
+        tutorialVideo1Title: "КАК УСТАНОВИТЬ ИЛИ ИМПОРТИРОВАТЬ SHADER 7z И ЕГО ФАЙЛ КОНФИГУРАЦИИ (.txt)",
+        tutorialVideo2Title: "КАК УСТАНОВИТЬ ИЛИ ИМПОРТИРОВАТЬ SHADER 7z БЕЗ ФАЙЛА КОНФИГУРАЦИИ",
         downloadsTitle: "Скачивания",
         detailInstallText: "Файл шейдера является отредактированным архивом .7z, поэтому сначала распакуйте его, затем переместите файл шейдера в папку shaderpacks в папке Minecraft. Если у шейдера есть конфигурация (.txt), переместите её вместе с файлом shader .zip. Например: \"Skylumine Shaders.zip\" и \"Skylumine Shaders.zip.txt\". Если имя файла (.txt) не совпадает с именем файла шейдера, не перемещайте его в папку shaderpacks.",
         sortTitle: "Сортировка",
@@ -239,7 +274,7 @@ const translations = {
         modpack2Subtitle: "Основной модпак, но с добавлением Frog Mod.",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Платформа : Fabric Loader 0.19.2",
-        badgeBy: "by Seiyant"
+        badgeBy: "от Seiyant"
     },
     es: {
         heroSubhead: "Todos los shaders editados por Seiyant",
@@ -270,6 +305,13 @@ const translations = {
         detailBackText: "Volver",
         detailDownloadText: "Descargar",
         detailSourceText: "Fuente original",
+        mobileGluesBtnText: "Mobile Glues Settings",
+        mobileGluesNotice: "Estos ajustes están hechos específicamente para los shaders Derivative. Son menos recomendables para otros shaders.",
+        tutorialBtnText: "How to install",
+        tutorialTitle: "How to install",
+        tutorialDesc: "Elige un video tutorial a continuación.",
+        tutorialVideo1Title: "CÓMO INSTALAR O IMPORTAR UN SHADER 7z CON SU ARCHIVO DE CONFIGURACIÓN (.txt)",
+        tutorialVideo2Title: "CÓMO INSTALAR O IMPORTAR UN SHADER 7z SIN ARCHIVO DE CONFIGURACIÓN",
         downloadsTitle: "Descargas",
         detailInstallText: "El archivo del shader es una edición en formato .7z, así que primero debes extraerlo y luego mover el archivo del shader a la carpeta shaderpacks de tu carpeta de Minecraft. Si el shader tiene una configuración (.txt), muévela también junto con el archivo shader .zip. Por ejemplo: \"Skylumine Shaders.zip\" y \"Skylumine Shaders.zip.txt\". Si el nombre del archivo (.txt) no coincide con el nombre del archivo del shader, no lo muevas a la carpeta shaderpacks.",
         sortTitle: "Ordenar",
@@ -287,7 +329,7 @@ const translations = {
         modpack2Subtitle: "El modpack principal pero con Frog Mod añadido.",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Plataforma : Fabric Loader 0.19.2",
-        badgeBy: "by Seiyant"
+        badgeBy: "por Seiyant"
     },
     pt: {
         heroSubhead: "Todos os shaders editados por Seiyant",
@@ -318,6 +360,13 @@ const translations = {
         detailBackText: "Voltar",
         detailDownloadText: "Baixar",
         detailSourceText: "Fonte original",
+        mobileGluesBtnText: "Mobile Glues Settings",
+        mobileGluesNotice: "Estas configurações foram feitas especificamente para os shaders Derivative. São menos recomendadas para outros shaders.",
+        tutorialBtnText: "How to install",
+        tutorialTitle: "How to install",
+        tutorialDesc: "Escolha um vídeo tutorial abaixo.",
+        tutorialVideo1Title: "COMO INSTALAR OU IMPORTAR UM SHADER 7z COM SEU ARQUIVO DE CONFIGURAÇÃO (.txt)",
+        tutorialVideo2Title: "COMO INSTALAR OU IMPORTAR UM SHADER 7z SEM ARQUIVO DE CONFIGURAÇÃO",
         downloadsTitle: "Downloads",
         detailInstallText: "O arquivo do shader é uma edição em formato .7z, então extraia-o primeiro e depois mova o arquivo do shader para a pasta shaderpacks dentro da pasta do Minecraft. Se o shader tiver uma configuração (.txt), mova-a também junto com o arquivo shader .zip. Por exemplo: \"Skylumine Shaders.zip\" e \"Skylumine Shaders.zip.txt\". Se o nome do arquivo (.txt) não for igual ao nome do arquivo do shader, não o mova para a pasta shaderpacks.",
         sortTitle: "Ordenar",
@@ -335,7 +384,7 @@ const translations = {
         modpack2Subtitle: "O modpack principal, mas com Frog Mod adicionado.",
         badgeMinecraft: "Minecraft : 1.21.1",
         badgePlatform: "Plataforma : Fabric Loader 0.19.2",
-        badgeBy: "by Seiyant"
+        badgeBy: "por Seiyant"
     }
 };
 
@@ -346,6 +395,7 @@ const shadersData = [
         developer: "HaringPro",
         editor: "Seiyant",
         released: true,
+        mobileGlues: true,
         url: "https://sfile.co/ywnW3uf0FnH",
         downloads: [
             { name: "Derivative NeuPolished", url: "https://sfile.co/ywnW3uf0FnH" }
@@ -359,6 +409,7 @@ const shadersData = [
         developer: "HaringPro",
         editor: "Seiyant",
         released: true,
+        mobileGlues: true,
         url: "https://sfile.co/GsaA4qgwzJ7",
         icon: "imgs/neu.png",
         sourceUrl: "https://texture-packs.com/shaders/derivative/"
@@ -389,6 +440,7 @@ const shadersData = [
         developer: "HaringPro", 
         editor: "Seiyant", 
         released: true,
+        mobileGlues: true,
         url: "https://sfile.co/Im1nop0MVx5",
         icon: "imgs/der.png",
         sourceUrl: "https://texture-packs.com/shaders/derivative/",
@@ -399,6 +451,7 @@ const shadersData = [
         developer: "HaringPro", 
         editor: "Seiyant", 
         released: true,
+        mobileGlues: true,
         url: "https://sfile.co/YHtsYvg7jJv",
         icon: "imgs/der.png",
         sourceUrl: "https://texture-packs.com/shaders/derivative/",
@@ -429,6 +482,7 @@ const shadersData = [
         developer: "HaringPro", 
         editor: "Seiyant", 
         released: true,
+        mobileGlues: true,
         url: "https://sfile.co/FdcAvQBZGWg",
         icon: "imgs/der.png",
         sourceUrl: "https://texture-packs.com/shaders/derivative/",
@@ -439,6 +493,7 @@ const shadersData = [
         developer: "HaringPro", 
         editor: "Seiyant", 
         released: true,
+        mobileGlues: true,
         url: "https://sfile.co/QeXp1QFan2w",
         icon: "imgs/der.png",
         sourceUrl: "https://texture-packs.com/shaders/derivative/",
@@ -449,6 +504,7 @@ const shadersData = [
         developer: "HaringPro", 
         editor: "Seiyant", 
         released: true,
+        mobileGlues: true,
         url: "https://sfile.co/6PUVt0AUDVm",
         icon: "imgs/der.png",
         sourceUrl: "https://texture-packs.com/shaders/derivative/",
@@ -900,6 +956,9 @@ function applyLanguage( lang) {
     document.querySelectorAll('#prevText, #prevTextBottom').forEach(el => el.innerText = t.prevText);
     document.querySelectorAll('#nextText, #nextTextBottom').forEach(el => el.innerText = t.nextText);
     document.getElementById('currentLangLabel').innerText = t.langName || lang.toUpperCase();
+    const mgNotice = document.getElementById('mobileGluesNotice');
+    if (mgNotice) mgNotice.innerText = t.mobileGluesNotice || translations.en.mobileGluesNotice;
+    updateTutorialText();
     
     disclaimerExpanded = false;
     const btn = document.getElementById('disclaimerReadBtn');
@@ -931,60 +990,41 @@ function findItemFromHash() {
     return null;
 }
 
-function getShaderDownloads(item) {
-    if (!item) return [];
-    if (Array.isArray(item.downloads) && item.downloads.length) return item.downloads;
-    if (item.url) return [{ name: item.title, url: item.url }];
-    return [];
+
+function isDerivativeShader(item) {
+    if (!item) return false;
+    if (item.mobileGlues === true) return true;
+    if (typeof item.title === 'string' && item.title.indexOf('Derivative') === 0) return true;
+    if (typeof item.sourceUrl === 'string' && item.sourceUrl.indexOf('/derivative/') !== -1) return true;
+    return false;
 }
 
-function renderDetailDownloads(item, isShader) {
-    const section = document.getElementById('detailDownloads');
-    const list = document.getElementById('detailDownloadList');
-    if (!section || !list) return;
-
+function openMobileGluesModal() {
+    const modal = document.getElementById('mobileGluesModal');
+    if (!modal) return;
     const t = translations[currentLang] || translations.en;
-    list.innerHTML = '';
+    const notice = document.getElementById('mobileGluesNotice');
+    if (notice) notice.innerText = t.mobileGluesNotice || translations.en.mobileGluesNotice;
+    const title = document.getElementById('mobileGluesTitle');
+    if (title) title.innerText = t.mobileGluesBtnText || 'Mobile Glues Settings';
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+}
 
-    if (!isShader) {
-        section.style.display = 'none';
-        return;
-    }
-
-    const downloads = getShaderDownloads(item);
-    if (!downloads.length) {
-        section.style.display = 'none';
-        return;
-    }
-
-    downloads.forEach((download, index) => {
-        if (!download || !download.url) return;
-        const row = document.createElement('div');
-        row.className = 'detail-download-item';
-
-        const name = document.createElement('span');
-        name.className = 'detail-download-name';
-        name.innerText = download.name || `${item.title}${index ? ` (${index + 1})` : ''}`;
-
-        const link = document.createElement('a');
-        link.className = 'detail-download-link';
-        link.href = download.url;
-        link.target = '_blank';
-        link.rel = 'noopener';
-        link.innerHTML = '<span class="material-symbols-outlined">download</span><span class="detail-download-link-text">' + (t.detailDownloadText || 'Download') + '</span>';
-
-        row.appendChild(name);
-        row.appendChild(link);
-        list.appendChild(row);
-    });
-
-    section.style.display = list.children.length ? 'block' : 'none';
+function closeMobileGluesModal() {
+    const modal = document.getElementById('mobileGluesModal');
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
 }
 
 function openItemPage(type, item, updateHash = true) {
     const page = document.getElementById('itemDetailPage');
     if (!page || !item || (type === 'shader' ? !item.released : !item.url)) return;
 
+    closeMobileGluesModal();
     const t = translations[currentLang] || translations.en;
     const isShader = type === 'shader';
     const id = isShader ? getShaderId(item) : getModpackId(item);
@@ -998,7 +1038,6 @@ function openItemPage(type, item, updateHash = true) {
 
     const icon = document.getElementById('detailIcon');
     const titleEl = document.getElementById('detailTitle');
-    const meta = document.getElementById('detailMeta');
     const description = document.getElementById('detailDescription');
     const actions = document.getElementById('detailActions');
     const sortBar = document.getElementById('sortBar');
@@ -1009,20 +1048,10 @@ function openItemPage(type, item, updateHash = true) {
     titleEl.innerText = title;
 
     if (isShader) {
-        meta.style.display = 'inline-flex';
-        document.getElementById('detailDeveloper').innerText = item.developer;
-        document.getElementById('detailEditor').innerText = item.editor;
         description.style.display = 'none';
-        const instructions = document.getElementById('detailInstructions');
-        instructions.innerText = t.detailInstallText || translations.en.detailInstallText;
-        instructions.style.display = 'block';
     } else {
-        meta.style.display = 'none';
         description.style.display = 'block';
         description.innerText = t[item.subtitleKey] || item.subtitleKey;
-        const instructions = document.getElementById('detailInstructions');
-        instructions.style.display = 'none';
-        instructions.innerText = '';
     }
 
     actions.style.display = 'flex';
@@ -1030,17 +1059,12 @@ function openItemPage(type, item, updateHash = true) {
     const downloadBtn = document.getElementById('detailDownloadBtn');
     const downloadText = document.getElementById('detailDownloadText');
     if (downloadBtn) {
-        if (isShader) {
-            downloadBtn.style.display = 'none';
-        } else {
-            downloadBtn.href = item.url || '#';
-            downloadBtn.style.display = item.url ? 'inline-flex' : 'none';
-        }
+        downloadBtn.href = item.url || '#';
+        downloadBtn.style.display = item.url ? 'inline-flex' : 'none';
     }
     if (downloadText) downloadText.innerText = t.detailDownloadText || 'Download';
 
     document.getElementById('detailBackText').innerText = t.detailBackText || 'Back';
-    renderDetailDownloads(item, isShader);
 
     const iconBtn = document.getElementById('detailIconBtn');
     const iconText = document.getElementById('detailIconText');
@@ -1061,7 +1085,116 @@ function openItemPage(type, item, updateHash = true) {
         sourceBtn.style.display = 'none';
     }
 
+    const mgBtn = document.getElementById('detailMobileGluesBtn');
+    const mgText = document.getElementById('detailMobileGluesText');
+    if (mgBtn) {
+        if (isShader && isDerivativeShader(item)) {
+            if (mgText) mgText.innerText = t.mobileGluesBtnText || 'Mobile Glues Settings';
+            mgBtn.style.display = 'inline-flex';
+        } else {
+            mgBtn.style.display = 'none';
+        }
+    }
+
     window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+
+const tutorialResSources = {
+    tutorialVideo1: { '720p': 'imgs/tut1.mp4', '480p': 'imgs/tut1-480p.mp4', '360p': 'imgs/tut1-360p.mp4' },
+    tutorialVideo2: { '720p': 'imgs/tut2.mp4', '480p': 'imgs/tut2-480p.mp4', '360p': 'imgs/tut2-360p.mp4' }
+};
+
+function updateTutorialResButtons(videoId, res) {
+    document.querySelectorAll('.tutorial-res-btn[data-video="' + videoId + '"]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.res === res);
+    });
+}
+
+function setTutorialResolution(videoId, res) {
+    const video = document.getElementById(videoId);
+    if (!video) return;
+    const sources = tutorialResSources[videoId] || {};
+    const targetSrc = sources[res];
+    if (!targetSrc || video.dataset.res === res) return;
+    const time = video.currentTime || 0;
+    const playing = !video.paused;
+    const onLoaded = () => {
+        video.removeEventListener('loadedmetadata', onLoaded);
+        try { video.currentTime = Math.min(time, video.duration || time); } catch (e) {}
+        if (playing) { const p = video.play(); if (p && p.catch) p.catch(() => {}); }
+    };
+    const onError = () => {
+        video.removeEventListener('error', onError);
+        if (res !== '720p') {
+            document.querySelectorAll('.tutorial-res-btn[data-video="' + videoId + '"][data-res="' + res + '"]').forEach(btn => { btn.disabled = true; });
+            setTutorialResolution(videoId, '720p');
+        }
+    };
+    video.dataset.res = res;
+    updateTutorialResButtons(videoId, res);
+    video.addEventListener('loadedmetadata', onLoaded);
+    video.addEventListener('error', onError);
+    video.src = targetSrc;
+    video.load();
+}
+
+function pauseOtherTutorialVideos(currentId) {
+    ['tutorialVideo1', 'tutorialVideo2'].forEach(id => {
+        if (id === currentId) return;
+        const other = document.getElementById(id);
+        if (other && !other.paused) other.pause();
+    });
+}
+
+function updateTutorialText() {
+    const t = translations[currentLang] || translations.en;
+    const setText = (id, value) => { const el = document.getElementById(id); if (el) el.innerText = value; };
+    setText('tutorialBtnText', t.tutorialBtnText || 'How to install');
+    setText('tutorialTitle', t.tutorialTitle || 'How to install');
+    setText('tutorialDesc', t.tutorialDesc || '');
+    setText('tutorialVideo1Title', t.tutorialVideo1Title || '');
+    setText('tutorialVideo2Title', t.tutorialVideo2Title || '');
+    setText('tutorialBackText', t.detailBackText || 'Back');
+}
+
+function openTutorialPage() {
+    const page = document.getElementById('tutorialPage');
+    if (!page) return;
+    closeMobileGluesModal();
+    const detailPage = document.getElementById('itemDetailPage');
+    const releasePage = document.getElementById('shaderReleasePage');
+    const list = document.getElementById('downloadList');
+    const modpackList = document.getElementById('modpackList');
+    const searchBox = document.querySelector('.search-box');
+    const paginationTop = document.getElementById('paginationTop');
+    const paginationBottom = document.getElementById('paginationBottom');
+    const paginationInfo = document.getElementById('paginationInfo');
+    const disclaimer = document.getElementById('disclaimerCard');
+    const modpackDisclaimer = document.getElementById('modpackDisclaimer');
+    const comingSoon = document.getElementById('comingSoonArea');
+    const sortBar = document.getElementById('sortBar');
+    if (detailPage) detailPage.style.display = 'none';
+    if (releasePage) releasePage.style.display = 'none';
+    if (list) list.style.display = 'none';
+    if (modpackList) modpackList.style.display = 'none';
+    if (searchBox) searchBox.style.display = 'none';
+    if (sortBar) sortBar.style.display = 'none';
+    if (paginationTop) paginationTop.style.display = 'none';
+    if (paginationBottom) paginationBottom.style.display = 'none';
+    if (paginationInfo) paginationInfo.style.display = 'none';
+    if (disclaimer) disclaimer.style.display = 'none';
+    if (modpackDisclaimer) modpackDisclaimer.style.display = 'none';
+    if (comingSoon) comingSoon.style.display = 'none';
+    updateTutorialText();
+    page.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function closeTutorialPage() {
+    const page = document.getElementById('tutorialPage');
+    if (page) page.style.display = 'none';
+    switchTab(currentTab);
 }
 
 function openShaderReleasePage( shaderTitle) {
@@ -1096,6 +1229,7 @@ function closeShaderReleasePage() {
 }
 
 function closeItemPage(updateHash = true) {
+    closeMobileGluesModal();
     if (updateHash && window.location.hash) {
         history.pushState({}, '', window.location.pathname + window.location.search);
     }
@@ -1119,6 +1253,8 @@ function setDetailVisibility(visible) {
     const comingSoon = document.getElementById('comingSoonArea');
 
     if (visible) {
+        const tutorialPage = document.getElementById('tutorialPage');
+        if (tutorialPage) tutorialPage.style.display = 'none';
         list.style.display = 'none';
         modpackList.style.display = 'none';
         searchBox.style.display = 'none';
@@ -1147,6 +1283,9 @@ function updateReleasePageText() {
 }
 
 function switchTab(tab) {
+    closeMobileGluesModal();
+    const tutorialPage = document.getElementById('tutorialPage');
+    if (tutorialPage) tutorialPage.style.display = 'none';
 
     const releasePage = document.getElementById('shaderReleasePage');
     const detailPage = document.getElementById('itemDetailPage');
@@ -1255,6 +1394,19 @@ document.getElementById('headerLogo')?.addEventListener('click', () => {
 
 document.getElementById('releaseBackBtn')?.addEventListener('click', closeShaderReleasePage);
 document.getElementById('detailBackBtn')?.addEventListener('click', () => closeItemPage(true));
+document.getElementById('detailMobileGluesBtn')?.addEventListener('click', openMobileGluesModal);
+document.getElementById('tutorialCardBtn')?.addEventListener('click', openTutorialPage);
+document.getElementById('tutorialBackBtn')?.addEventListener('click', closeTutorialPage);
+document.querySelectorAll('.tutorial-res-btn').forEach(btn => {
+    btn.addEventListener('click', () => setTutorialResolution(btn.dataset.video, btn.dataset.res));
+});
+['tutorialVideo1', 'tutorialVideo2'].forEach(id => {
+    const video = document.getElementById(id);
+    if (video) video.addEventListener('play', () => pauseOtherTutorialVideos(id));
+});
+document.getElementById('mobileGluesCloseBtn')?.addEventListener('click', closeMobileGluesModal);
+document.getElementById('mobileGluesBackdrop')?.addEventListener('click', closeMobileGluesModal);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMobileGluesModal(); });
 window.addEventListener('hashchange', () => {
     const target = findItemFromHash();
     if (target) openItemPage(target.type, target.item, false);
