@@ -1,15 +1,9 @@
 // @ts-nocheck
-
 const translations = {
     en: {
-        heroSubhead: "All shaders edited by Seiyant",
-        modpackHeroSubhead: "Modpack used by Seiyant",
         followLabel: "Follow TikTok →",
         donateTitle: "Support Seiyant",
         donateSub: "Donate via Sociabuzz →",
-        disclaimerText: "<p>All shader files here are just edits made by me, Seiyant. I'm not the original creator of any of these shaders, and I never claim to be. I just tweak the settings to make them look a bit better and run a bit smoother. All copyrights belong to the original shader developers.</p><p>All shader settings are free. So don't waste your money buying shader configs, show some respect and support the original developers instead.</p>",
-        modpackDisclaimerText: "If there are any errors or issues, feel free to DM my account and make sure you're following.",
-        modpackDisclaimerTitle: "Disclaimer",
         searchPlaceholder: "Search files...",
         prevText: "Prev",
         nextText: "Next",
@@ -18,8 +12,7 @@ const translations = {
         ofText: "of",
         shadersText: "shaders",
         noResultText: "No matching shaders",
-        comingSoonTitle: "Discontinued",
-        comingSoonDesc: "Modpacks are discontinued for now.",
+        comingSoonTitle: "Modpack updates are paused for now💦",
         releaseKicker: "Upcoming Release",
         releaseDescription: "These shaders will be released when the account reaches 4,000 followers.",
         releaseFollowersText: "Release at 4,000 followers",
@@ -34,6 +27,9 @@ const translations = {
         mobileGluesNotice: "These settings are made specifically for Derivative shaders. They are less recommended for other shaders.",
         tutorialBtnText: "How to install",
         tutorialTitle: "How to install",
+        editorLabel: "Edited by ",
+        developerLabel: "Developer: ",
+        tutorialSubtitle: "Watch the video →",
         tutorialDesc: "Choose a tutorial video below.",
         tutorialVideo1Title: "HOW TO INSTALL/IMPORT SHADER 7z WITH ITS CONFIGURATION FILE (.txt)",
         tutorialVideo2Title: "HOW TO INSTALL/IMPORT SHADER 7z WITHOUT ITS CONFIGURATION FILE",
@@ -57,14 +53,9 @@ const translations = {
         badgeBy: "by Seiyant"
     },
     id: {
-        heroSubhead: "Semua shader yang diedit oleh Seiyant",
-        modpackHeroSubhead: "Modpack yang digunakan oleh Seiyant",
         followLabel: "Ikuti TikTok →",
         donateTitle: "Dukung Seiyant",
         donateSub: "Donasi melalui Sociabuzz →",
-        disclaimerText: "<p>Semua file shader di sini merupakan hasil edit yang dibuat oleh saya, Seiyant. Saya bukan pembuat asli shader tersebut dan tidak pernah mengklaim sebagai pembuatnya. Saya hanya menyesuaikan pengaturannya agar tampilannya lebih baik dan berjalan lebih ringan. Semua hak cipta tetap menjadi milik developer asli shader tersebut.</p><p>Semua pengaturan shader tersedia secara gratis. Oleh karena itu, tidak perlu mengeluarkan uang untuk membeli konfigurasi shader. Harap menghargai dan mendukung developer aslinya.</p>",
-        modpackDisclaimerText: "Jika terdapat error atau masalah, silakan kirim DM ke akun saya dan pastikan Anda sudah mengikuti akun tersebut.",
-        modpackDisclaimerTitle: "Penafian",
         searchPlaceholder: "Cari file...",
         prevText: "Sebelumnya",
         nextText: "Selanjutnya",
@@ -73,8 +64,7 @@ const translations = {
         ofText: "dari",
         shadersText: "shader",
         noResultText: "Tidak ada shader yang cocok",
-        comingSoonTitle: "Discontinued",
-        comingSoonDesc: "Modpack dihentikan untuk sementara waktu.",
+        comingSoonTitle: "Pembaruan modpack dijeda untuk sementara💦",
         releaseKicker: "Segera Hadir",
         releaseDescription: "Shader ini akan dirilis saat akun mencapai 4.000 followers.",
         releaseFollowersText: "Rilis saat mencapai 4.000 followers",
@@ -87,8 +77,11 @@ const translations = {
         detailSourceText: "Sumber Asli",
         mobileGluesBtnText: "Mobile Glues Settings",
         mobileGluesNotice: "Pengaturan ini khusus dibuat untuk shader Derivative. Kurang direkomendasikan untuk shader lainnya.",
-        tutorialBtnText: "How to install",
-        tutorialTitle: "How to install",
+        tutorialBtnText: "Cara install",
+        tutorialTitle: "Cara install",
+        editorLabel: "Diedit oleh ",
+        developerLabel: "Pengembang: ",
+        tutorialSubtitle: "Tonton videonya →",
         tutorialDesc: "Pilih video tutorial di bawah ini.",
         tutorialVideo1Title: "CARA INSTALL/IMPOR SHADER 7z BESERTA FILE KONFIGURASINYA (.txt)",
         tutorialVideo2Title: "CARA INSTALL/IMPOR SHADER 7z TANPA FILE KONFIGURASINYA",
@@ -101,8 +94,8 @@ const translations = {
         listSizeTitle: "Jumlah",
         listSizeLabel: "Jumlah per halaman",
         downloadIconText: "Unduh Ikon",
-        headerShaders: "Shaders",
-        headerModpacks: "Modpacks",
+        headerShaders: "Shader",
+        headerModpacks: "Modpack",
         modpack1Title: "Modpack Utama",
         modpack1Subtitle: "Ini adalah modpack yang saya gunakan untuk membuat konten Minecraft.",
         modpack2Title: "Modpack Utama (Frog Mod)",
@@ -112,14 +105,9 @@ const translations = {
         badgeBy: "oleh Seiyant"
     },
     ph: {
-        heroSubhead: "Lahat ng shader na na-edit ni Seiyant",
-        modpackHeroSubhead: "Modpack na ginagamit ni Seiyant",
         followLabel: "I-follow ang TikTok →",
         donateTitle: "Suportahan si Seiyant",
         donateSub: "Mag-donate sa Sociabuzz →",
-        disclaimerText: "<p>Ang lahat ng shader file dito ay mga edit lamang na ginawa ko, Seiyant. Hindi ako ang orihinal na gumawa ng mga shader na ito, at hindi ko kailanman sinasabing ako ay. Inaayos ko lang ang mga setting para maging mas maganda at mas maayos ang takbo. Lahat ng copyright ay pagmamay-ari ng orihinal na developer ng shader.</p><p>Lahat ng shader settings ay libre. Kaya huwag sayangin ang iyong pera sa pagbili ng shader configs, magpakita ng respeto at suportahan ang orihinal na mga developer.</p>",
-        modpackDisclaimerText: "Kung mayroong anumang error o isyu, mag-DM lang sa aking account at siguraduhing naka-follow.",
-        modpackDisclaimerTitle: "Pagtanggi sa Pananagutan",
         searchPlaceholder: "Maghanap ng file...",
         prevText: "Nakaraan",
         nextText: "Susunod",
@@ -128,13 +116,12 @@ const translations = {
         ofText: "ng",
         shadersText: "shader",
         noResultText: "Walang shader na tugma",
-        comingSoonTitle: "Discontinued",
-        comingSoonDesc: "Ang mga modpack ay itinigil pansamantala.",
+        comingSoonTitle: "Naka-pause muna ang mga update ng modpack💦",
         releaseKicker: "Malapit nang I-release",
         releaseDescription: "Ire-release ang mga shader na ito kapag umabot ang account sa 4,000 followers.",
         releaseFollowersText: "I-release sa 4,000 followers",
         releaseBackText: "Bumalik",
-        langName: "Filipino",
+        langName: "PH",
         readBtn: "Basahin",
         closeBtn: "Isara",
         detailBackText: "Bumalik",
@@ -142,8 +129,11 @@ const translations = {
         detailSourceText: "Orihinal na Pinagmulan",
         mobileGluesBtnText: "Mobile Glues Settings",
         mobileGluesNotice: "Ang mga setting na ito ay partikular na ginawa para sa mga Derivative shader. Hindi ito gaanong inirerekomenda para sa ibang shader.",
-        tutorialBtnText: "How to install",
-        tutorialTitle: "How to install",
+        tutorialBtnText: "Paano mag-install",
+        tutorialTitle: "Paano mag-install",
+        editorLabel: "Na-edit ni ",
+        developerLabel: "Developer: ",
+        tutorialSubtitle: "Panoorin ang video →",
         tutorialDesc: "Pumili ng tutorial video sa ibaba.",
         tutorialVideo1Title: "PAANO MAG-INSTALL/MAG-IMPORT NG SHADER 7z KASAMA ANG CONFIGURATION FILE NITO (.txt)",
         tutorialVideo2Title: "PAANO MAG-INSTALL/MAG-IMPORT NG SHADER 7z NANG WALANG CONFIGURATION FILE",
@@ -155,9 +145,9 @@ const translations = {
         sortReverse: "Baliktad",
         listSizeTitle: "Bilang",
         listSizeLabel: "Bilang bawat pahina",
-        downloadIconText: "I-download ang Icon",
-        headerShaders: "Shaders",
-        headerModpacks: "Modpacks",
+        downloadIconText: "I-download ang icon",
+        headerShaders: "Mga Shader",
+        headerModpacks: "Mga Modpack",
         modpack1Title: "Pangunahing Modpack",
         modpack1Subtitle: "Ito ang modpack na ginagamit ko para gumawa ng Minecraft content.",
         modpack2Title: "Pangunahing Modpack (Frog Mod)",
@@ -167,14 +157,9 @@ const translations = {
         badgeBy: "ni Seiyant"
     },
     vn: {
-        heroSubhead: "Tất cả shader được chỉnh sửa bởi Seiyant",
-        modpackHeroSubhead: "Modpack được Seiyant sử dụng",
         followLabel: "Theo dõi TikTok →",
         donateTitle: "Ủng hộ Seiyant",
         donateSub: "Quyên góp qua Sociabuzz →",
-        disclaimerText: "<p>Tất cả các file shader ở đây chỉ là bản chỉnh sửa của tôi, Seiyant. Tôi không phải là người tạo ra các shader này, và tôi không bao giờ tuyên bố như vậy. Tôi chỉ điều chỉnh cài đặt để chúng trông đẹp hơn và chạy mượt mà hơn. Mọi bản quyền thuộc về nhà phát triển shader gốc.</p><p>Tất cả cài đặt shader đều miễn phí. Vì vậy, đừng lãng phí tiền mua config shader, hãy tôn trọng và ủng hộ các nhà phát triển gốc.</p>",
-        modpackDisclaimerText: "Nếu có bất kỳ lỗi hoặc vấn đề gì, hãy nhắn tin cho tài khoản của tôi và đảm bảo bạn đã theo dõi.",
-        modpackDisclaimerTitle: "Tuyên bố miễn trừ",
         searchPlaceholder: "Tìm kiếm file...",
         prevText: "Trước",
         nextText: "Tiếp",
@@ -183,8 +168,7 @@ const translations = {
         ofText: "của",
         shadersText: "shader",
         noResultText: "Không có shader phù hợp",
-        comingSoonTitle: "Discontinued",
-        comingSoonDesc: "Các modpack tạm thời ngừng phát hành.",
+        comingSoonTitle: "Bản cập nhật modpack tạm dừng💦",
         releaseKicker: "Sắp Ra Mắt",
         releaseDescription: "Các shader này sẽ được phát hành khi tài khoản đạt 4.000 người theo dõi.",
         releaseFollowersText: "Phát hành ở 4.000 người theo dõi",
@@ -197,8 +181,11 @@ const translations = {
         detailSourceText: "Nguồn Gốc",
         mobileGluesBtnText: "Mobile Glues Settings",
         mobileGluesNotice: "Các cài đặt này được tạo riêng cho shader Derivative. Ít được khuyến nghị cho các shader khác.",
-        tutorialBtnText: "How to install",
-        tutorialTitle: "How to install",
+        tutorialBtnText: "Cách cài đặt",
+        tutorialTitle: "Cách cài đặt",
+        editorLabel: "Được chỉnh sửa bởi ",
+        developerLabel: "Nhà phát triển: ",
+        tutorialSubtitle: "Xem video →",
         tutorialDesc: "Chọn video hướng dẫn bên dưới.",
         tutorialVideo1Title: "CÁCH CÀI ĐẶT HOẶC NHẬP SHADER 7z KÈM TỆP CẤU HÌNH CỦA NÓ (.txt)",
         tutorialVideo2Title: "CÁCH CÀI ĐẶT HOẶC NHẬP SHADER 7z KHÔNG CÓ TỆP CẤU HÌNH",
@@ -211,8 +198,8 @@ const translations = {
         listSizeTitle: "Số lượng",
         listSizeLabel: "Số lượng mỗi trang",
         downloadIconText: "Tải biểu tượng",
-        headerShaders: "Shaders",
-        headerModpacks: "Modpacks",
+        headerShaders: "Shader",
+        headerModpacks: "Modpack",
         modpack1Title: "Modpack Chính",
         modpack1Subtitle: "Đây là modpack tôi dùng để tạo nội dung Minecraft.",
         modpack2Title: "Modpack Chính (Frog Mod)",
@@ -222,14 +209,9 @@ const translations = {
         badgeBy: "bởi Seiyant"
     },
     ru: {
-        heroSubhead: "Все шейдеры отредактированы Seiyant",
-        modpackHeroSubhead: "Модпак, используемый Seiyant",
         followLabel: "Подписаться на TikTok →",
         donateTitle: "Поддержать Seiyant",
         donateSub: "Пожертвовать через Sociabuzz →",
-        disclaimerText: "<p>Все файлы шейдеров здесь — это просто мои правки, Seiyant. Я не являюсь оригинальным создателем этих шейдеров и никогда не утверждаю обратного. Я просто настраиваю параметры, чтобы они выглядели лучше и работали плавнее. Все авторские права принадлежат оригинальным разработчикам шейдеров.</p><p>Все настройки шейдеров бесплатны. Не тратьте деньги на покупку конфигов шейдеров, проявите уважение и поддержите оригинальных разработчиков.</p>",
-        modpackDisclaimerText: "Если есть какие-либо ошибки или проблемы, напишите в личные сообщения моему аккаунту и убедитесь, что вы подписаны.",
-        modpackDisclaimerTitle: "Отказ от ответственности",
         searchPlaceholder: "Поиск файлов...",
         prevText: "Назад",
         nextText: "Вперед",
@@ -238,8 +220,7 @@ const translations = {
         ofText: "из",
         shadersText: "шейдеров",
         noResultText: "Шейдеры не найдены",
-        comingSoonTitle: "Discontinued",
-        comingSoonDesc: "Модпаки временно прекращены.",
+        comingSoonTitle: "Обновления модпаков временно приостановлены💦",
         releaseKicker: "Скорый Релиз",
         releaseDescription: "Эти шейдеры будут выпущены, когда аккаунт достигнет 4 000 подписчиков.",
         releaseFollowersText: "Релиз при 4 000 подписчиках",
@@ -252,8 +233,11 @@ const translations = {
         detailSourceText: "Оригинальный источник",
         mobileGluesBtnText: "Mobile Glues Settings",
         mobileGluesNotice: "Эти настройки созданы специально для шейдеров Derivative. Для других шейдеров они рекомендуются в меньшей степени.",
-        tutorialBtnText: "How to install",
-        tutorialTitle: "How to install",
+        tutorialBtnText: "Как установить",
+        tutorialTitle: "Как установить",
+        editorLabel: "Редактор: ",
+        developerLabel: "Разработчик: ",
+        tutorialSubtitle: "Смотрите видео →",
         tutorialDesc: "Выберите обучающее видео ниже.",
         tutorialVideo1Title: "КАК УСТАНОВИТЬ ИЛИ ИМПОРТИРОВАТЬ SHADER 7z И ЕГО ФАЙЛ КОНФИГУРАЦИИ (.txt)",
         tutorialVideo2Title: "КАК УСТАНОВИТЬ ИЛИ ИМПОРТИРОВАТЬ SHADER 7z БЕЗ ФАЙЛА КОНФИГУРАЦИИ",
@@ -266,8 +250,8 @@ const translations = {
         listSizeTitle: "Количество",
         listSizeLabel: "На странице",
         downloadIconText: "Скачать иконку",
-        headerShaders: "Shaders",
-        headerModpacks: "Modpacks",
+        headerShaders: "Шейдеры",
+        headerModpacks: "Модпаки",
         modpack1Title: "Основной Модпак",
         modpack1Subtitle: "Это модпак, который я использую для создания контента Minecraft.",
         modpack2Title: "Основной Модпак (Frog Mod)",
@@ -277,14 +261,9 @@ const translations = {
         badgeBy: "от Seiyant"
     },
     es: {
-        heroSubhead: "Todos los shaders editados por Seiyant",
-        modpackHeroSubhead: "Modpack usado por Seiyant",
         followLabel: "Seguir en TikTok →",
         donateTitle: "Apoyar a Seiyant",
         donateSub: "Donar vía Sociabuzz →",
-        disclaimerText: "<p>Todos los archivos de shaders aquí son solo ediciones hechas por mí, Seiyant. No soy el creador original de ninguno de estos shaders, y nunca pretendo serlo. Solo ajusto la configuración para que se vean mejor y funcionen más fluidamente. Todos los derechos de autor pertenecen a los desarrolladores originales de shaders.</p><p>Todas las configuraciones de shaders son gratuitas. Así que no gastes dinero comprando configuraciones de shaders, muestra respeto y apoya a los desarrolladores originales.</p>",
-        modpackDisclaimerText: "Si hay algún error o problema, no dudes en enviarme un DM y asegúrate de estar siguiendo.",
-        modpackDisclaimerTitle: "Aviso legal",
         searchPlaceholder: "Buscar archivos...",
         prevText: "Anterior",
         nextText: "Siguiente",
@@ -293,8 +272,7 @@ const translations = {
         ofText: "de",
         shadersText: "shaders",
         noResultText: "No hay shaders que coincidan",
-        comingSoonTitle: "Discontinued",
-        comingSoonDesc: "Los modpacks están descontinuados por ahora.",
+        comingSoonTitle: "Las actualizaciones de modpacks están pausadas por ahora💦",
         releaseKicker: "Próximamente",
         releaseDescription: "Estos shaders se lanzarán cuando la cuenta alcance los 4.000 seguidores.",
         releaseFollowersText: "Lanzamiento a los 4.000 seguidores",
@@ -307,8 +285,11 @@ const translations = {
         detailSourceText: "Fuente original",
         mobileGluesBtnText: "Mobile Glues Settings",
         mobileGluesNotice: "Estos ajustes están hechos específicamente para los shaders Derivative. Son menos recomendables para otros shaders.",
-        tutorialBtnText: "How to install",
-        tutorialTitle: "How to install",
+        tutorialBtnText: "Cómo instalar",
+        tutorialTitle: "Cómo instalar",
+        editorLabel: "Editado por ",
+        developerLabel: "Desarrollador: ",
+        tutorialSubtitle: "Mira el video →",
         tutorialDesc: "Elige un video tutorial a continuación.",
         tutorialVideo1Title: "CÓMO INSTALAR O IMPORTAR UN SHADER 7z CON SU ARCHIVO DE CONFIGURACIÓN (.txt)",
         tutorialVideo2Title: "CÓMO INSTALAR O IMPORTAR UN SHADER 7z SIN ARCHIVO DE CONFIGURACIÓN",
@@ -332,14 +313,9 @@ const translations = {
         badgeBy: "por Seiyant"
     },
     pt: {
-        heroSubhead: "Todos os shaders editados por Seiyant",
-        modpackHeroSubhead: "Modpack usado por Seiyant",
         followLabel: "Seguir no TikTok →",
         donateTitle: "Apoiar Seiyant",
         donateSub: "Doar via Sociabuzz →",
-        disclaimerText: "<p>Todos os arquivos de shaders aqui são apenas edições feitas por mim, Seiyant. Não sou o criador original de nenhum desses shaders e nunca afirmo ser. Apenas ajusto as configurações para que pareçam melhores e funcionem mais suavemente. Todos os direitos autorais pertencem aos desenvolvedores originais de shaders.</p><p>Todas as configurações de shaders são gratuitas. Portanto, não desperdice seu dinheiro comprando configurações de shaders, mostre respeito e apoie os desenvolvedores originais.</p>",
-        modpackDisclaimerText: "Se houver algum erro ou problema, sinta-se à vontade para enviar uma DM para minha conta e certifique-se de estar seguindo.",
-        modpackDisclaimerTitle: "Aviso legal",
         searchPlaceholder: "Procurar arquivos...",
         prevText: "Anterior",
         nextText: "Próximo",
@@ -348,8 +324,7 @@ const translations = {
         ofText: "de",
         shadersText: "shaders",
         noResultText: "Nenhum shader correspondente",
-        comingSoonTitle: "Discontinued",
-        comingSoonDesc: "Os modpacks estão descontinuados por enquanto.",
+        comingSoonTitle: "As atualizações de modpacks estão pausadas por enquanto💦",
         releaseKicker: "Em Breve",
         releaseDescription: "Esses shaders serão lançados quando a conta atingir 4.000 seguidores.",
         releaseFollowersText: "Lançamento aos 4.000 seguidores",
@@ -362,8 +337,11 @@ const translations = {
         detailSourceText: "Fonte original",
         mobileGluesBtnText: "Mobile Glues Settings",
         mobileGluesNotice: "Estas configurações foram feitas especificamente para os shaders Derivative. São menos recomendadas para outros shaders.",
-        tutorialBtnText: "How to install",
-        tutorialTitle: "How to install",
+        tutorialBtnText: "Como instalar",
+        tutorialTitle: "Como instalar",
+        editorLabel: "Editado por ",
+        developerLabel: "Desenvolvedor: ",
+        tutorialSubtitle: "Assista ao vídeo →",
         tutorialDesc: "Escolha um vídeo tutorial abaixo.",
         tutorialVideo1Title: "COMO INSTALAR OU IMPORTAR UM SHADER 7z COM SEU ARQUIVO DE CONFIGURAÇÃO (.txt)",
         tutorialVideo2Title: "COMO INSTALAR OU IMPORTAR UM SHADER 7z SEM ARQUIVO DE CONFIGURAÇÃO",
@@ -387,7 +365,6 @@ const translations = {
         badgeBy: "por Seiyant"
     }
 };
-
 const shadersData = [
     {
         title: "Derivative NeuPolished",
@@ -590,7 +567,6 @@ const shadersData = [
         sourceUrl: "https://www.curseforge.com/minecraft/shaders/skylumine-shaders",
     }
 ];
-
 const modpacksData = [
     { 
         titleKey: "modpack1Title",
@@ -607,7 +583,6 @@ const modpacksData = [
         badges: ["badgeMinecraft", "badgePlatform", "badgeBy"]
     }
 ];
-
 let currentLang = 'en';
 let currentPage = 1;
 let currentDisplayItems = [];
@@ -616,11 +591,8 @@ let allShadersElements = [];
 let allModpackElements = [];
 let sortMode = 'uploaded';
 let sortReverse = false;
-let disclaimerExpanded = false;
-let itemsPerPage = 5;
-
+let itemsPerPage = 10;
 let isDarkMode = true;
-
 function toggleTheme() {
     isDarkMode = !isDarkMode;
     document.body.classList.toggle('light-mode', !isDarkMode);
@@ -633,7 +605,6 @@ function toggleTheme() {
     }
     localStorage.setItem('seiyantTheme', isDarkMode ? 'dark' : 'light');
 }
-
 function loadTheme() {
     const saved = localStorage.getItem('seiyantTheme');
     if (saved === 'light') {
@@ -646,7 +617,6 @@ function loadTheme() {
         document.getElementById('themeToggle').querySelector('.material-symbols-outlined').textContent = 'dark_mode';
     }
 }
-
 function slugify(value) {
     return String(value)
         .trim()
@@ -655,15 +625,12 @@ function slugify(value) {
         .replace(/^-+|-+$/g, '')
         .toLowerCase();
 }
-
 function getShaderId(shader) {
     return `shader-${slugify(shader.title)}`;
 }
-
 function getModpackId(modpack) {
     return `modpack-${slugify(modpack.titleKey)}`;
 }
-
 function getSortTitle(item, type) {
     if (type === 'modpack') {
         const t = translations[currentLang] || translations.en;
@@ -671,7 +638,6 @@ function getSortTitle(item, type) {
     }
     return item.title;
 }
-
 function sortData(data, type) {
     const sorted = [...data];
     sorted.sort((a, b) => {
@@ -683,26 +649,23 @@ function sortData(data, type) {
     if (sortReverse) sorted.reverse();
     return sorted;
 }
-
 function buildShaderElements() {
     const container = document.getElementById('downloadList');
     container.innerHTML = '';
     allShadersElements = [];
-
     sortData(shadersData, 'shader').forEach((shader, index) => {
         const item = document.createElement('a');
         item.className = 'download-item';
         item.style.animationDelay = `${0.05 + (index * 0.05)}s`;
         item.href = `#${getShaderId(shader)}`;
         item._itemData = shader;
-
         item.innerHTML = `
             <img src="${shader.icon}" alt="${shader.title}" class="shader-icon" onerror="this.style.display='none'">
             <div class="item-content">
                 <div class="item-title">${shader.title}</div>
                 <div class="badge-group">
-                    <div class="badge-row"><span class="meta-badge">Developer: ${shader.developer}</span></div>
-                    <div class="badge-row"><span class="meta-badge-new">Edited by ${shader.editor}</span></div>
+                    <div class="badge-row"><span class="meta-badge">${(translations[currentLang] || translations.en).developerLabel || 'Developer: '}${shader.developer}</span></div>
+                    <div class="badge-row"><span class="meta-badge-new">${(translations[currentLang] || translations.en).editorLabel || 'Edited by '}${shader.editor}</span></div>
                 </div>
             </div>
             <span class="material-symbols-outlined arrow-icon">chevron_right</span>
@@ -716,20 +679,17 @@ function buildShaderElements() {
     });
     currentDisplayItems = [...allShadersElements];
 }
-
 function buildModpackElements() {
     const container = document.getElementById('modpackList');
     container.innerHTML = '';
     const t = translations[currentLang];
     allModpackElements = [];
-
     sortData(modpacksData, 'modpack').forEach((modpack, index) => {
         const item = document.createElement('a');
         item.href = `#${getModpackId(modpack)}`;
         item.className = 'download-item modpack-item';
         item.style.animationDelay = `${0.05 + (index * 0.05)}s`;
         item._itemData = modpack;
-
         const title = t[modpack.titleKey] || modpack.titleKey;
         const subtitle = t[modpack.subtitleKey] || modpack.subtitleKey;
         const badgesHTML = modpack.badges.map((badgeKey) => {
@@ -737,7 +697,6 @@ function buildModpackElements() {
             if (badgeKey === 'badgeBy') return `<div class="badge-row"><span class="meta-badge-new">${badgeText}</span></div>`;
             return `<div class="badge-row"><span class="meta-badge">${badgeText}</span></div>`;
         }).join('');
-
         item.innerHTML = `
             <img src="imgs/fabric.png" alt="Fabric" class="shader-icon modpack-icon" onerror="this.style.display='none'">
             <div class="item-content">
@@ -755,26 +714,21 @@ function buildModpackElements() {
         });
     });
 }
-
 function normalizeSearchText(value) {
     return String(value || '').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
 }
-
 function applySearch() {
     if (currentTab !== 'shaders') return;
     const input = document.getElementById('searchInput');
     const keyword = normalizeSearchText(input?.value);
-
     currentDisplayItems = allShadersElements.filter(item => {
         const data = item._itemData || {};
         const text = [data.title, data.developer, data.editor].map(normalizeSearchText).join(' ');
         return text.includes(keyword);
     });
-
     currentPage = 1;
     renderPage();
 }
-
 function applySort() {
     buildShaderElements();
     buildModpackElements();
@@ -783,7 +737,6 @@ function applySort() {
     updateListSizeUI();
     applySearch();
 }
-
 function updateSortUI() {
     const t = translations[currentLang] || translations.en;
     const btnText = document.getElementById('sortBtnText');
@@ -798,7 +751,6 @@ function updateSortUI() {
     const reverseBtn = document.getElementById('sortReverseBtn');
     if (reverseBtn) reverseBtn.classList.toggle('active', sortReverse);
 }
-
 function setupSort() {
     const wrapper = document.getElementById('sortWrapper');
     const btn = document.getElementById('sortBtn');
@@ -825,7 +777,6 @@ function setupSort() {
     });
     updateSortUI();
 }
-
 function updateListSizeUI() {
     const btnText = document.getElementById('listSizeBtnText');
     const wrapper = document.getElementById('listSizeWrapper');
@@ -836,7 +787,6 @@ function updateListSizeUI() {
         option.classList.toggle('active', Number(option.dataset.size) === itemsPerPage);
     });
 }
-
 function setupListSize() {
     const wrapper = document.getElementById('listSizeWrapper');
     const btn = document.getElementById('listSizeBtn');
@@ -861,7 +811,6 @@ function setupListSize() {
     });
     updateListSizeUI();
 }
-
 function renderPage() {
     const total = Math.ceil(currentDisplayItems.length / itemsPerPage);
     let page = currentPage;
@@ -869,20 +818,16 @@ function renderPage() {
     if (page > total && total > 0) page = total;
     if (total === 0) page = 1;
     currentPage = page;
-    
     allShadersElements.forEach(el => el.style.display = 'none');
-    
     const start = (currentPage - 1) * itemsPerPage;
     const end = start + itemsPerPage;
     for (let i = start; i < end && i < currentDisplayItems.length; i++) {
         currentDisplayItems[i].style.display = 'flex';
     }
-    
     const t = translations[currentLang];
     const prefix = t?.pagePrefix || 'Page';
     document.getElementById('pageIndicatorTop').innerText = `${prefix} ${currentPage}`;
     document.getElementById('pageIndicatorBottom').innerText = `${prefix} ${currentPage}`;
-    
     const prevBtns = [document.getElementById('prevBtnTop'), document.getElementById('prevBtnBottom')];
     const nextBtns = [document.getElementById('nextBtnTop'), document.getElementById('nextBtnBottom')];
     prevBtns.forEach(btn => {
@@ -893,39 +838,19 @@ function renderPage() {
         if (currentPage === total || total === 0) btn.classList.add('disabled');
         else btn.classList.remove('disabled');
     });
-    
     const info = document.getElementById('paginationInfo');
     if (info && t) {
         if (currentDisplayItems.length === 0) info.innerText = t.noResultText;
         else info.innerText = `${t.showingText} ${start+1} - ${Math.min(end, currentDisplayItems.length)} ${t.ofText} ${currentDisplayItems.length} ${t.shadersText}`;
     }
 }
-
-function toggleDisclaimer() {
-    disclaimerExpanded = !disclaimerExpanded;
-    const btn = document.getElementById('disclaimerReadBtn');
-    const textDiv = document.getElementById('disclaimerText');
-    const t = translations[currentLang];
-    if (btn && t) {
-        btn.querySelector('span:first-child').innerText = disclaimerExpanded ? t.closeBtn : t.readBtn;
-        if (disclaimerExpanded) {
-            btn.classList.add('expanded');
-            textDiv.classList.add('expanded');
-        } else {
-            btn.classList.remove('expanded');
-            textDiv.classList.remove('expanded');
-        }
-    }
-}
-
 function updateHeaderText() {
     const t = translations[currentLang];
     if (!t) return;
     const headerText = document.getElementById('headerLogoText');
     headerText.innerText = currentTab === 'shaders' ? t.headerShaders : t.headerModpacks;
 }
-
-function updateHeroText() {
+function updateTabClass() {
     const t = translations[currentLang];
     if (!t) return;
     if (currentTab === 'shaders') {
@@ -934,41 +859,29 @@ function updateHeroText() {
         document.querySelector('.main-content').classList.add('modpacks-active');
     }
 }
-
 function applyLanguage( lang) {
     const t = translations[lang];
     if (!t) return;
     currentLang = lang;
-    updateHeroText();
+    updateTabClass();
     updateHeaderText();
     updateReleasePageText();
+    const tabShadersText = document.getElementById('tabShadersText');
+    if (tabShadersText) tabShadersText.innerText = t.headerShaders || 'Shaders';
+    const tabModpacksText = document.getElementById('tabModpacksText');
+    if (tabModpacksText) tabModpacksText.innerText = t.headerModpacks || 'Modpacks';
     document.getElementById('followLabel').innerText = t.followLabel;
     document.getElementById('donateTitle').innerHTML = t.donateTitle;
     document.getElementById('donateSub').innerText = t.donateSub;
-    document.getElementById('disclaimerTitle').innerText = t.disclaimerTitle || 'Disclaimer';
-    document.getElementById('disclaimerText').innerHTML = t.disclaimerText;
     document.getElementById('searchInput').placeholder = t.searchPlaceholder;
     document.getElementById('comingSoonTitle').innerText = t.comingSoonTitle;
-    document.getElementById('comingSoonDesc').innerText = t.comingSoonDesc;
-    document.getElementById('modpackDisclaimerTitle').innerText = t.modpackDisclaimerTitle || 'Disclaimer';
-    document.getElementById('modpackDisclaimerText').innerHTML = t.modpackDisclaimerText || '';
-    
     document.querySelectorAll('#prevText, #prevTextBottom').forEach(el => el.innerText = t.prevText);
     document.querySelectorAll('#nextText, #nextTextBottom').forEach(el => el.innerText = t.nextText);
     document.getElementById('currentLangLabel').innerText = t.langName || lang.toUpperCase();
     const mgNotice = document.getElementById('mobileGluesNotice');
     if (mgNotice) mgNotice.innerText = t.mobileGluesNotice || translations.en.mobileGluesNotice;
     updateTutorialText();
-    
-    disclaimerExpanded = false;
-    const btn = document.getElementById('disclaimerReadBtn');
-    const textDiv = document.getElementById('disclaimerText');
-    if (btn) {
-        btn.querySelector('span:first-child').innerText = t.readBtn;
-        btn.classList.remove('expanded');
-        textDiv.classList.remove('expanded');
-    }
-    
+    buildShaderElements();
     buildModpackElements();
     updateSortUI();
     applySearch();
@@ -976,21 +889,15 @@ function applyLanguage( lang) {
     if (currentDetail) openItemPage(currentDetail.type, currentDetail.item, false);
     localStorage.setItem('seiyantLang', lang);
 }
-
 function findItemFromHash() {
     const hash = window.location.hash.replace(/^#/, '');
     if (!hash) return null;
-
     const shader = shadersData.find(item => item.released && getShaderId(item) === hash);
     if (shader) return { type: 'shader', item: shader };
-
     const modpack = modpacksData.find(item => getModpackId(item) === hash);
     if (modpack) return { type: 'modpack', item: modpack };
-
     return null;
 }
-
-
 function isDerivativeShader(item) {
     if (!item) return false;
     if (item.mobileGlues === true) return true;
@@ -998,7 +905,6 @@ function isDerivativeShader(item) {
     if (typeof item.sourceUrl === 'string' && item.sourceUrl.indexOf('/derivative/') !== -1) return true;
     return false;
 }
-
 function openMobileGluesModal() {
     const modal = document.getElementById('mobileGluesModal');
     if (!modal) return;
@@ -1011,7 +917,6 @@ function openMobileGluesModal() {
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
 }
-
 function closeMobileGluesModal() {
     const modal = document.getElementById('mobileGluesModal');
     if (!modal) return;
@@ -1019,89 +924,84 @@ function closeMobileGluesModal() {
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
 }
-
 function openItemPage(type, item, updateHash = true) {
     const page = document.getElementById('itemDetailPage');
     if (!page || !item || (type === 'shader' ? !item.released : !item.url)) return;
-
     closeMobileGluesModal();
     const t = translations[currentLang] || translations.en;
     const isShader = type === 'shader';
     const id = isShader ? getShaderId(item) : getModpackId(item);
     const title = isShader ? item.title : (t[item.titleKey] || item.titleKey);
-
     if (updateHash && window.location.hash !== `#${id}`) {
         history.pushState({ itemId: id }, '', `#${id}`);
     }
-
     setDetailVisibility(true);
-
     const icon = document.getElementById('detailIcon');
     const titleEl = document.getElementById('detailTitle');
     const description = document.getElementById('detailDescription');
     const actions = document.getElementById('detailActions');
     const sortBar = document.getElementById('sortBar');
     if (sortBar) sortBar.style.display = 'none';
-
     icon.src = isShader ? item.icon : 'imgs/fabric.png';
     icon.alt = title;
     titleEl.innerText = title;
-
     if (isShader) {
         description.style.display = 'none';
     } else {
         description.style.display = 'block';
         description.innerText = t[item.subtitleKey] || item.subtitleKey;
     }
-
     actions.style.display = 'flex';
-
     const downloadBtn = document.getElementById('detailDownloadBtn');
     const downloadText = document.getElementById('detailDownloadText');
     if (downloadBtn) {
         downloadBtn.href = item.url || '#';
-        downloadBtn.style.display = item.url ? 'inline-flex' : 'none';
+        downloadBtn.style.display = item.url ? 'flex' : 'none';
     }
     if (downloadText) downloadText.innerText = t.detailDownloadText || 'Download';
-
     document.getElementById('detailBackText').innerText = t.detailBackText || 'Back';
-
     const sourceBtn = document.getElementById('detailSourceBtn');
     const sourceText = document.getElementById('detailSourceText');
     if (isShader && item.sourceUrl) {
         sourceBtn.href = item.sourceUrl;
         sourceText.innerText = t.detailSourceText || 'Original Source';
-        sourceBtn.style.display = 'inline-flex';
+        sourceBtn.style.display = 'flex';
     } else {
         sourceBtn.style.display = 'none';
     }
-
     const mgBtn = document.getElementById('detailMobileGluesBtn');
     const mgText = document.getElementById('detailMobileGluesText');
     if (mgBtn) {
         if (isShader && isDerivativeShader(item)) {
             if (mgText) mgText.innerText = t.mobileGluesBtnText || 'Mobile Glues Settings';
-            mgBtn.style.display = 'inline-flex';
+            mgBtn.style.display = 'flex';
         } else {
             mgBtn.style.display = 'none';
         }
     }
-
+    const iconBtn = document.getElementById('detailIconBtn');
+    const iconText = document.getElementById('detailIconText');
+    if (iconBtn) {
+        if (isShader && item.icon) {
+            iconBtn.href = item.icon;
+            iconBtn.setAttribute('download', item.icon.split('/').pop() || 'icon.png');
+            if (iconText) iconText.innerText = t.downloadIconText || 'Download Icon';
+            iconBtn.style.display = 'flex';
+        } else {
+            iconBtn.style.display = 'none';
+        }
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
-
-
 const tutorialResSources = {
     tutorialVideo1: { '720p': 'imgs/tut1.mp4', '480p': 'imgs/tut1-480p.mp4', '360p': 'imgs/tut1-360p.mp4' },
     tutorialVideo2: { '720p': 'imgs/tut2.mp4', '480p': 'imgs/tut2-480p.mp4', '360p': 'imgs/tut2-360p.mp4' }
 };
-
 function updateTutorialResButtons(videoId, res) {
     document.querySelectorAll('.tutorial-res-btn[data-video="' + videoId + '"]').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.res === res);
     });
 }
-
 function setTutorialResolution(videoId, res) {
     const video = document.getElementById(videoId);
     if (!video) return;
@@ -1129,7 +1029,6 @@ function setTutorialResolution(videoId, res) {
     video.src = targetSrc;
     video.load();
 }
-
 function pauseOtherTutorialVideos(currentId) {
     ['tutorialVideo1', 'tutorialVideo2'].forEach(id => {
         if (id === currentId) return;
@@ -1137,18 +1036,17 @@ function pauseOtherTutorialVideos(currentId) {
         if (other && !other.paused) other.pause();
     });
 }
-
 function updateTutorialText() {
     const t = translations[currentLang] || translations.en;
     const setText = (id, value) => { const el = document.getElementById(id); if (el) el.innerText = value; };
     setText('tutorialBtnText', t.tutorialBtnText || 'How to install');
     setText('tutorialTitle', t.tutorialTitle || 'How to install');
+    setText('tutorialSubtitleLabel', t.tutorialSubtitle || '');
     setText('tutorialDesc', t.tutorialDesc || '');
     setText('tutorialVideo1Title', t.tutorialVideo1Title || '');
     setText('tutorialVideo2Title', t.tutorialVideo2Title || '');
     setText('tutorialBackText', t.detailBackText || 'Back');
 }
-
 function openTutorialPage() {
     const page = document.getElementById('tutorialPage');
     if (!page) return;
@@ -1161,8 +1059,6 @@ function openTutorialPage() {
     const paginationTop = document.getElementById('paginationTop');
     const paginationBottom = document.getElementById('paginationBottom');
     const paginationInfo = document.getElementById('paginationInfo');
-    const disclaimer = document.getElementById('disclaimerCard');
-    const modpackDisclaimer = document.getElementById('modpackDisclaimer');
     const comingSoon = document.getElementById('comingSoonArea');
     const sortBar = document.getElementById('sortBar');
     if (detailPage) detailPage.style.display = 'none';
@@ -1174,20 +1070,16 @@ function openTutorialPage() {
     if (paginationTop) paginationTop.style.display = 'none';
     if (paginationBottom) paginationBottom.style.display = 'none';
     if (paginationInfo) paginationInfo.style.display = 'none';
-    if (disclaimer) disclaimer.style.display = 'none';
-    if (modpackDisclaimer) modpackDisclaimer.style.display = 'none';
     if (comingSoon) comingSoon.style.display = 'none';
     updateTutorialText();
     page.style.display = 'block';
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
-
 function closeTutorialPage() {
     const page = document.getElementById('tutorialPage');
     if (page) page.style.display = 'none';
     switchTab(currentTab);
 }
-
 function openShaderReleasePage( shaderTitle) {
     const page = document.getElementById('shaderReleasePage');
     const list = document.getElementById('downloadList');
@@ -1195,12 +1087,9 @@ function openShaderReleasePage( shaderTitle) {
     const paginationTop = document.getElementById('paginationTop');
     const paginationBottom = document.getElementById('paginationBottom');
     const paginationInfo = document.getElementById('paginationInfo');
-    const disclaimer = document.getElementById('disclaimerCard');
     const sortBar = document.getElementById('sortBar');
-
     if (!page) return;
     if (sortBar) sortBar.style.display = 'none';
-
     document.getElementById('releaseTitle').innerText = shaderTitle;
     page.style.display = 'block';
     list.style.display = 'none';
@@ -1208,17 +1097,13 @@ function openShaderReleasePage( shaderTitle) {
     paginationTop.style.display = 'none';
     paginationBottom.style.display = 'none';
     paginationInfo.style.display = 'none';
-    disclaimer.style.display = 'none';
-
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
-
 function closeShaderReleasePage() {
     const page = document.getElementById('shaderReleasePage');
     if (page) page.style.display = 'none';
     switchTab('shaders');
 }
-
 function closeItemPage(updateHash = true) {
     closeMobileGluesModal();
     if (updateHash && window.location.hash) {
@@ -1228,21 +1113,16 @@ function closeItemPage(updateHash = true) {
     if (page) page.style.display = 'none';
     switchTab(currentTab);
 }
-
 function setDetailVisibility(visible) {
     const page = document.getElementById('itemDetailPage');
     if (page) page.style.display = visible ? 'block' : 'none';
-
     const list = document.getElementById('downloadList');
     const modpackList = document.getElementById('modpackList');
     const searchBox = document.querySelector('.search-box');
     const paginationTop = document.getElementById('paginationTop');
     const paginationBottom = document.getElementById('paginationBottom');
     const paginationInfo = document.getElementById('paginationInfo');
-    const disclaimer = document.getElementById('disclaimerCard');
-    const modpackDisclaimer = document.getElementById('modpackDisclaimer');
     const comingSoon = document.getElementById('comingSoonArea');
-
     if (visible) {
         const tutorialPage = document.getElementById('tutorialPage');
         if (tutorialPage) tutorialPage.style.display = 'none';
@@ -1254,12 +1134,9 @@ function setDetailVisibility(visible) {
         paginationTop.style.display = 'none';
         paginationBottom.style.display = 'none';
         paginationInfo.style.display = 'none';
-        disclaimer.style.display = 'none';
-        modpackDisclaimer.style.display = 'none';
         comingSoon.style.display = 'none';
     }
 }
-
 function updateReleasePageText() {
     const t = translations[currentLang];
     if (!t) return;
@@ -1272,41 +1149,32 @@ function updateReleasePageText() {
     setText('releaseFollowersText', t.releaseFollowersText);
     setText('releaseBackText', t.releaseBackText);
 }
-
 function switchTab(tab) {
     closeMobileGluesModal();
     const tutorialPage = document.getElementById('tutorialPage');
     if (tutorialPage) tutorialPage.style.display = 'none';
-
     const releasePage = document.getElementById('shaderReleasePage');
     const detailPage = document.getElementById('itemDetailPage');
     if (releasePage) releasePage.style.display = 'none';
     if (detailPage) detailPage.style.display = 'none';
-
     currentTab = tab;
     const shadersTab = document.getElementById('shadersTabBtn');
     const modpacksTab = document.getElementById('modpacksTabBtn');
     const downloadList = document.getElementById('downloadList');
     const comingSoon = document.getElementById('comingSoonArea');
     const modpackList = document.getElementById('modpackList');
-    const modpackDisclaimer = document.getElementById('modpackDisclaimer');
-    const disclaimerCard = document.getElementById('disclaimerCard');
     const searchBox = document.querySelector('.search-box');
     const paginationTop = document.getElementById('paginationTop');
     const paginationBottom = document.getElementById('paginationBottom');
     const paginationInfo = document.getElementById('paginationInfo');
-    
-    updateHeroText();
+    updateTabClass();
     updateHeaderText();
-    
     if (tab === 'shaders') {
         shadersTab.classList.add('active');
         modpacksTab.classList.remove('active');
         downloadList.style.display = 'flex';
         modpackList.style.display = 'none';
-        modpackDisclaimer.style.display = 'none';
         comingSoon.style.display = 'none';
-        disclaimerCard.style.display = 'block';
         searchBox.style.display = 'flex';
         const sortBar = document.getElementById('sortBar');
         if (sortBar) sortBar.style.display = 'flex';
@@ -1322,9 +1190,7 @@ function switchTab(tab) {
         shadersTab.classList.remove('active');
         downloadList.style.display = 'none';
         modpackList.style.display = 'none';
-        modpackDisclaimer.style.display = 'block';
         comingSoon.style.display = 'block';
-        disclaimerCard.style.display = 'none';
         searchBox.style.display = 'none';
         paginationTop.style.display = 'none';
         paginationBottom.style.display = 'none';
@@ -1332,34 +1198,27 @@ function switchTab(tab) {
         buildModpackElements();
     }
 }
-
 document.getElementById('searchInput')?.addEventListener('input', applySearch);
-
 function setupPagination() {
     const prevTop = document.getElementById('prevBtnTop');
     const nextTop = document.getElementById('nextBtnTop');
     const prevBottom = document.getElementById('prevBtnBottom');
     const nextBottom = document.getElementById('nextBtnBottom');
-    
     if (prevTop) prevTop.addEventListener('click', () => { if (currentPage > 1 && currentTab === 'shaders') { currentPage--; renderPage(); } });
     if (nextTop) nextTop.addEventListener('click', () => { const total = Math.ceil(currentDisplayItems.length / itemsPerPage); if (currentPage < total && currentTab === 'shaders') { currentPage++; renderPage(); } });
     if (prevBottom) prevBottom.addEventListener('click', () => { if (currentPage > 1 && currentTab === 'shaders') { currentPage--; renderPage(); } });
     if (nextBottom) nextBottom.addEventListener('click', () => { const total = Math.ceil(currentDisplayItems.length / itemsPerPage); if (currentPage < total && currentTab === 'shaders') { currentPage++; renderPage(); } });
 }
-
 function initLangPopup() {
     const langWrapper = document.getElementById('langPopupWrapper');
     const langBtn = document.getElementById('langBtn');
-    
     document.addEventListener('click', ( e) => {
         if (!langWrapper.contains(e.target)) langWrapper.classList.remove('active');
     });
-    
     langBtn.addEventListener('click', ( e) => {
         e.stopPropagation();
         langWrapper.classList.toggle('active');
     });
-    
     document.querySelectorAll('[data-lang]').forEach(opt => {
         opt.addEventListener('click', () => {
             const lang = opt.dataset.lang;
@@ -1369,12 +1228,9 @@ function initLangPopup() {
         });
     });
 }
-
 document.getElementById('themeToggle').addEventListener('click', toggleTheme);
-
 document.getElementById('shadersTabBtn')?.addEventListener('click', () => switchTab('shaders'));
 document.getElementById('modpacksTabBtn')?.addEventListener('click', () => switchTab('modpacks'));
-
 document.getElementById('headerLogo')?.addEventListener('click', () => {
     if (currentTab === 'shaders') {
         switchTab('modpacks');
@@ -1382,7 +1238,6 @@ document.getElementById('headerLogo')?.addEventListener('click', () => {
         switchTab('shaders');
     }
 });
-
 document.getElementById('releaseBackBtn')?.addEventListener('click', closeShaderReleasePage);
 document.getElementById('detailBackBtn')?.addEventListener('click', () => closeItemPage(true));
 document.getElementById('detailMobileGluesBtn')?.addEventListener('click', openMobileGluesModal);
@@ -1407,9 +1262,6 @@ window.addEventListener('hashchange', () => {
         switchTab(currentTab);
     }
 });
-
-document.getElementById('disclaimerReadBtn')?.addEventListener('click', toggleDisclaimer);
-
 loadTheme();
 buildShaderElements();
 buildModpackElements();
@@ -1417,11 +1269,9 @@ setupPagination();
 setupSort();
 setupListSize();
 initLangPopup();
-
 const savedLang = localStorage.getItem('seiyantLang');
 if (savedLang && translations[savedLang]) applyLanguage(savedLang);
 else applyLanguage('en');
-
 const initialHashItem = findItemFromHash();
 if (initialHashItem) {
     currentTab = initialHashItem.type === 'modpack' ? 'modpacks' : 'shaders';

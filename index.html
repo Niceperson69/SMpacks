@@ -3,24 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>kontolhitam69</title>
+    <title>Seiyant Shaders</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0,1" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=-apple-system,BlinkMacSystemFont,SF+Pro+Text,Helvetica Neue&display=swap" />
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="app-container">
-        
         <div class="header-bar">
             <div class="logo" id="headerLogo">
                 <span id="headerLogoText">Shaders</span>
             </div>
             <div class="header-actions">
-                
                 <button id="themeToggle" class="header-btn theme-btn">
                     <span class="material-symbols-outlined">dark_mode</span>
                 </button>
-                
                 <div class="popup-wrapper" id="langPopupWrapper">
                     <button id="langBtn" class="header-btn">
                         <span class="material-symbols-outlined">language</span>
@@ -52,17 +49,7 @@
                 </div>
             </div>
         </div>
-
-        
         <div class="main-content">
-            
-            <div class="hero">
-                <div class="hero-text">
-                    <div class="subhead" id="heroSubhead"></div>
-                </div>
-            </div>
-
-            
             <div class="combined-card">
                 <a href="https://www.tiktok.com/@xanderseii?_r=1&_t=ZS-96mzmKFxC35" class="combined-item tiktok-part" target="_blank">
                     <div class="combined-left">
@@ -91,34 +78,17 @@
                         <div class="support-icon"><span class="material-symbols-outlined">play_circle</span></div>
                         <div class="combined-text">
                             <div class="combined-username" id="tutorialBtnText">How to install</div>
+                            <div class="combined-label" id="tutorialSubtitleLabel">Watch the video</div>
                         </div>
                     </div>
                     <div class="combined-icon"><span class="material-symbols-outlined">chevron_right</span></div>
                 </button>
             </div>
-
-            
-            <div class="disclaimer-card" id="disclaimerCard">
-                <span class="material-symbols-outlined disclaimer-icon">info</span>
-                <div class="disclaimer-content">
-                    <div class="disclaimer-header">
-                        <div class="disclaimer-title" id="disclaimerTitle">Disclaimer</div>
-                        <button id="disclaimerReadBtn" class="read-more-btn">
-                            <span>Read</span>
-                            <span class="material-symbols-outlined">expand_more</span>
-                        </button>
-                    </div>
-                    <div class="disclaimer-text" id="disclaimerText"></div>
-                </div>
-            </div>
-
-            
             <div class="toolbar-row">
             <div class="search-box">
                 <span class="material-symbols-outlined">search</span>
                 <input type="text" id="searchInput" placeholder="Search files...">
             </div>
-
             <div class="sort-bar" id="sortBar">
                 <div class="sort-wrapper" id="sortWrapper">
                     <button class="sort-btn" id="sortBtn" type="button">
@@ -143,7 +113,7 @@
                 <div class="list-size-wrapper" id="listSizeWrapper">
                     <button class="list-size-btn" id="listSizeBtn" type="button">
                         <span class="material-symbols-outlined">view_list</span>
-                        <span id="listSizeBtnText">5</span>
+                        <span id="listSizeBtnText">10</span>
                     </button>
                     <div class="list-size-menu" id="listSizeMenu">
                         <button class="list-size-option active" type="button" data-size="5">5</button>
@@ -153,40 +123,20 @@
                 </div>
             </div>
             </div>
-
             <div class="pagination-control" id="paginationTop">
                 <button class="page-btn" id="prevBtnTop"><span class="material-symbols-outlined">chevron_left</span> <span id="prevText">Prev</span></button>
                 <span class="page-number" id="pageIndicatorTop">Page 1</span>
                 <button class="page-btn" id="nextBtnTop"><span id="nextText">Next</span> <span class="material-symbols-outlined">chevron_right</span></button>
             </div>
-
-            
             <div class="download-list" id="downloadList"></div>
-
-            
-            <div class="modpack-disclaimer" id="modpackDisclaimer" style="display: none;">
-                <div class="disclaimer-card modpack-disclaimer-card">
-                    <span class="material-symbols-outlined disclaimer-icon">info</span>
-                    <div class="disclaimer-content">
-                        <div class="disclaimer-title" id="modpackDisclaimerTitle">Disclaimer</div>
-                        <div class="disclaimer-text expanded" id="modpackDisclaimerText"></div>
-                    </div>
-                </div>
-            </div>
-
-            
             <div class="modpack-list" id="modpackList" style="display: none;"></div>
-
-            
             <div class="coming-soon-area" id="comingSoonArea" style="display: none;">
                 <div class="coming-soon-glass">
-                    <div class="m3-loading" role="progressbar" aria-label="Loading"></div>
-                    <h3 id="comingSoonTitle">Modpacks Are Ready</h3>
-                    <p id="comingSoonDesc">Modpacks will be shared when we reach 2,000 followers.</p>
+                    <div class="loading-frame"><img src="imgs/mp.jpg" alt="Modpack" class="loading-frame-img"></div>
+                    <h3 id="comingSoonTitle">Modpack updates are paused for now</h3>
+                    <div class="m3-wavy" role="progressbar" aria-label="Loading"><svg viewBox="0 0 200 12" aria-hidden="true"><path class="m3-wavy-track" d="M0,6.0 L5,9.1 L10,7.6 L15,3.7 L20,3.2 L25,6.8 L30,9.2 L35,6.8 L40,3.2 L45,3.7 L50,7.6 L55,9.1 L60,6.0 L65,2.9 L70,4.4 L75,8.3 L80,8.8 L85,5.2 L90,2.8 L95,5.2 L100,8.8 L105,8.3 L110,4.4 L115,2.9 L120,6.0 L125,9.1 L130,7.6 L135,3.7 L140,3.2 L145,6.8 L150,9.2 L155,6.8 L160,3.2 L165,3.7 L170,7.6 L175,9.1 L180,6.0 L185,2.9 L190,4.4 L195,8.3 L200,8.8"/><path class="m3-wavy-active" pathLength="200" d="M0,6.0 L5,9.1 L10,7.6 L15,3.7 L20,3.2 L25,6.8 L30,9.2 L35,6.8 L40,3.2 L45,3.7 L50,7.6 L55,9.1 L60,6.0 L65,2.9 L70,4.4 L75,8.3 L80,8.8 L85,5.2 L90,2.8 L95,5.2 L100,8.8 L105,8.3 L110,4.4 L115,2.9 L120,6.0 L125,9.1 L130,7.6 L135,3.7 L140,3.2 L145,6.8 L150,9.2 L155,6.8 L160,3.2 L165,3.7 L170,7.6 L175,9.1 L180,6.0 L185,2.9 L190,4.4 L195,8.3 L200,8.8"/></svg></div>
                 </div>
             </div>
-
-            
             <div class="shader-release-page" id="shaderReleasePage" style="display: none;">
                 <button class="release-back-btn" id="releaseBackBtn">
                     <span class="material-symbols-outlined">arrow_back</span>
@@ -203,14 +153,11 @@
                     </div>
                 </div>
             </div>
-
-            
             <div class="item-detail-page" id="itemDetailPage" style="display: none;">
                 <button class="detail-back-btn" id="detailBackBtn" type="button">
                     <span class="material-symbols-outlined">arrow_back</span>
                     <span id="detailBackText">Back</span>
                 </button>
-
                 <div class="item-detail-card">
                     <img src="" alt="" class="detail-icon" id="detailIcon">
                     <h2 class="detail-title" id="detailTitle"></h2>
@@ -228,10 +175,13 @@
                             <span class="material-symbols-outlined">settings</span>
                             <span id="detailMobileGluesText">Mobile Glues Settings</span>
                         </button>
+                        <a class="detail-download-btn detail-icon-btn" id="detailIconBtn" href="#" download style="display: none;">
+                            <span class="material-symbols-outlined">image</span>
+                            <span id="detailIconText">Download Icon</span>
+                        </a>
                     </div>
                 </div>
             </div>
-
             <div class="tutorial-page" id="tutorialPage" style="display: none;">
                 <button class="detail-back-btn" id="tutorialBackBtn" type="button">
                     <span class="material-symbols-outlined">arrow_back</span>
@@ -270,7 +220,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="pagination-control" id="paginationBottom">
                 <button class="page-btn" id="prevBtnBottom"><span class="material-symbols-outlined">chevron_left</span> <span id="prevTextBottom">Prev</span></button>
                 <span class="page-number" id="pageIndicatorBottom">Page 1</span>
@@ -278,28 +227,23 @@
             </div>
             <div class="pagination-info" id="paginationInfo">Showing 1 - 5 of 15 shaders</div>
         </div>
-
-        
         <div class="bottom-bar">
             <div class="tab-switch">
                 <button id="shadersTabBtn" class="tab-btn active">
                     <span class="material-symbols-outlined">description</span>
-                    <span>Shaders</span>
+                    <span id="tabShadersText">Shaders</span>
                 </button>
                 <button id="modpacksTabBtn" class="tab-btn">
                     <span class="material-symbols-outlined">package_2</span>
-                    <span>Modpacks</span>
+                    <span id="tabModpacksText">Modpacks</span>
                 </button>
             </div>
         </div>
-
         <div class="footer">
             <span class="material-symbols-outlined">check_circle</span> 
             2026 - SeiyantTheCreator
         </div>
     </div>
-
-
     <div class="mg-modal" id="mobileGluesModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="mobileGluesTitle">
         <div class="mg-modal-backdrop" id="mobileGluesBackdrop"></div>
         <div class="mg-modal-card" role="document">
@@ -313,7 +257,6 @@
             <img src="imgs/MG.jpg" alt="Mobile Glues Settings" class="mg-modal-img">
         </div>
     </div>
-
     <script src="script.js"></script>
 </body>
 </html>
