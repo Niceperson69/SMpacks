@@ -28,6 +28,7 @@ const translations = {
         tutorialBtnText: "How to install",
         tutorialTitle: "How to install",
         editorLabel: "Edited by ",
+        patchedLabel: "Patched by ",
         developerLabel: "Developer: ",
         tutorialSubtitle: "Watch the video →",
         tutorialDesc: "Choose a tutorial video below.",
@@ -80,6 +81,7 @@ const translations = {
         tutorialBtnText: "Cara install",
         tutorialTitle: "Cara install",
         editorLabel: "Diedit oleh ",
+        patchedLabel: "Dipatch oleh ",
         developerLabel: "Pengembang: ",
         tutorialSubtitle: "Tonton videonya →",
         tutorialDesc: "Pilih video tutorial di bawah ini.",
@@ -132,6 +134,7 @@ const translations = {
         tutorialBtnText: "Paano mag-install",
         tutorialTitle: "Paano mag-install",
         editorLabel: "Na-edit ni ",
+        patchedLabel: "Na-patch ni ",
         developerLabel: "Developer: ",
         tutorialSubtitle: "Panoorin ang video →",
         tutorialDesc: "Pumili ng tutorial video sa ibaba.",
@@ -184,6 +187,7 @@ const translations = {
         tutorialBtnText: "Cách cài đặt",
         tutorialTitle: "Cách cài đặt",
         editorLabel: "Được chỉnh sửa bởi ",
+        patchedLabel: "Được vá bởi ",
         developerLabel: "Nhà phát triển: ",
         tutorialSubtitle: "Xem video →",
         tutorialDesc: "Chọn video hướng dẫn bên dưới.",
@@ -236,6 +240,7 @@ const translations = {
         tutorialBtnText: "Как установить",
         tutorialTitle: "Как установить",
         editorLabel: "Редактор: ",
+        patchedLabel: "Патч: ",
         developerLabel: "Разработчик: ",
         tutorialSubtitle: "Смотрите видео →",
         tutorialDesc: "Выберите обучающее видео ниже.",
@@ -288,6 +293,7 @@ const translations = {
         tutorialBtnText: "Cómo instalar",
         tutorialTitle: "Cómo instalar",
         editorLabel: "Editado por ",
+        patchedLabel: "Parcheado por ",
         developerLabel: "Desarrollador: ",
         tutorialSubtitle: "Mira el video →",
         tutorialDesc: "Elige un video tutorial a continuación.",
@@ -340,6 +346,7 @@ const translations = {
         tutorialBtnText: "Como instalar",
         tutorialTitle: "Como instalar",
         editorLabel: "Editado por ",
+        patchedLabel: "Patchado por ",
         developerLabel: "Desenvolvedor: ",
         tutorialSubtitle: "Assista ao vídeo →",
         tutorialDesc: "Escolha um vídeo tutorial abaixo.",
@@ -565,6 +572,17 @@ const shadersData = [
         url: "https://sfile.co/sCBK2OXMrgz",
         icon: "imgs/sky.png",
         sourceUrl: "https://www.curseforge.com/minecraft/shaders/skylumine-shaders",
+    },
+    { 
+        title: "Super Duper Vanilla (android patch)", 
+        uploadIndex: 19,
+        developer: "Eldestone", 
+        editor: "Seiyant", 
+        patched: true,
+        released: true,
+        url: "https://sfile.co/xJVT6wBUjNb",
+        icon: "imgs/sdv.png",
+        sourceUrl: "https://modrinth.com/shader/super-duper-vanilla",
     }
 ];
 const modpacksData = [
@@ -646,6 +664,7 @@ function sortData(data, type) {
         }
         return (a.uploadIndex ?? 0) - (b.uploadIndex ?? 0);
     });
+    if (sortMode !== 'alphabetical' && type === 'shader' && sorted.length > 1) sorted.unshift(sorted.pop());
     if (sortReverse) sorted.reverse();
     return sorted;
 }
@@ -665,7 +684,7 @@ function buildShaderElements() {
                 <div class="item-title">${shader.title}</div>
                 <div class="badge-group">
                     <div class="badge-row"><span class="meta-badge">${(translations[currentLang] || translations.en).developerLabel || 'Developer: '}${shader.developer}</span></div>
-                    <div class="badge-row"><span class="meta-badge-new">${(translations[currentLang] || translations.en).editorLabel || 'Edited by '}${shader.editor}</span></div>
+                    <div class="badge-row"><span class="meta-badge-new">${(translations[currentLang] || translations.en)[shader.patched ? 'patchedLabel' : 'editorLabel'] || (shader.patched ? 'Patched by ' : 'Edited by ')}${shader.editor}</span></div>
                 </div>
             </div>
             <span class="material-symbols-outlined arrow-icon">chevron_right</span>
